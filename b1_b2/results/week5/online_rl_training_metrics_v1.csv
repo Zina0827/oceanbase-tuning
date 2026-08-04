@@ -1,0 +1,2 @@
+trained_at,algorithm,offline_samples,real_samples,total_samples,ridge,train_mse
+2026-07-30T15:45:29,weighted_ridge_contextual_bandit,6,8,14,1.0,0.0002421

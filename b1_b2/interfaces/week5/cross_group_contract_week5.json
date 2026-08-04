@@ -1,0 +1,22 @@
+{
+  "database_tables": [
+    "ob_tuning_parameter_boundary",
+    "ob_tuning_trial_plan",
+    "ob_tuning_validation_feedback",
+    "ob_tuning_event_outbox"
+  ],
+  "rest_api": {
+    "GET /api/v1/b2/trials?status=planned": "B4 pulls planned trials.",
+    "POST /api/v1/b4/validation-results": "B4 posts validation feedback.",
+    "GET /api/v1/events?status=pending": "Consumers poll pending outbox events.",
+    "POST /api/v1/events/{event_id}/ack": "Consumer acknowledges event delivery."
+  },
+  "message_queue": {
+    "week5_implementation": "Outbox table polling.",
+    "future_target": "Kafka/RabbitMQ topic b2.trial.planned and b4.validation.completed."
+  },
+  "counts": {
+    "boundary_rows": 30,
+    "trial_rows": 30
+  }
+}

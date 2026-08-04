@@ -1,0 +1,18 @@
+{
+  "trained_at": "2026-07-31T15:28:08",
+  "algorithm": "gaussian_process_multi_objective_bo_v1",
+  "real_samples": 8,
+  "offline_samples": 6,
+  "total_training_samples": 14,
+  "accepted_candidates": 18,
+  "pareto_candidates": 1,
+  "objectives": "qps_gain,p95_reduction,reward,resource_cost_proxy",
+  "dry_run": true,
+  "feature_count": 11,
+  "safe_auto_parameters": [
+    "log_disk_throttling_percentage",
+    "log_disk_utilization_limit_threshold",
+    "log_disk_utilization_threshold"
+  ],
+  "note": "sklearn GP objects are not serialized; CSV outputs are the checkpoint artifact for this v1."
+}

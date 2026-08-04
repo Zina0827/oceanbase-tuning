@@ -1,0 +1,1042 @@
+workload_type,rank,parameter_name,category,final_dynamic_weight,static_impact_score,dynamic_reward,dynamic_abs_reward,dynamic_throughput_gain,dynamic_p95_latency_change,dynamic_evidence_count,evidence_type,risk_level,can_modify,action_type,interpretation
+MIXED,1,log_disk_utilization_threshold,磁盘IO,0.8744,0.8744,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,2,log_disk_throttling_maximum_duration,磁盘IO,0.8544,0.8544,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,3,enable_clog_encryption,磁盘IO,0.779067,0.779067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,4,log_disk_utilization_limit_threshold,磁盘IO,0.764241,0.8744,-0.048854,0.048854,-0.028404,0.0409,2,real_feedback_window,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,5,log_disk_throttling_percentage,磁盘IO,0.763733,0.763733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,6,standby_db_preferred_upstream_log_region,磁盘IO,0.763733,0.763733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,7,clog_io_isolation_mode,磁盘IO,0.762635,0.762635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,enum,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,8,vector_index_memory_saving_mode,内存管理,0.755333,0.755333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,9,memory_chunk_cache_size,内存管理,0.754235,0.754235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,10,cpu_quota_concurrency,CPU调度,0.7488,0.7488,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,11,px_workers_per_cpu_quota,CPU调度,0.7488,0.7488,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,12,syslog_io_bandwidth_limit,磁盘IO,0.742635,0.742635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,13,compaction_dag_cnt_limit,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,14,compaction_high_thread_score,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,15,compaction_low_thread_score,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,16,compaction_mid_thread_score,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,17,compaction_schedule_tablet_batch_cnt,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,18,dump_data_dictionary_to_log_interval,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,19,mds_compaction_high_thread_score,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,20,mds_compaction_mid_thread_score,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,21,ob_compaction_schedule_interval,磁盘IO,0.7384,0.7384,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,22,__min_full_resource_pool_memory,内存管理,0.734235,0.734235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,23,log_archive_concurrency,CPU调度,0.726133,0.726133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,24,log_restore_concurrency,CPU调度,0.726133,0.726133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,25,audit_log_compression,磁盘IO,0.7184,0.7184,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,26,load_data_diagnosis_log_compression,磁盘IO,0.7184,0.7184,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,27,shared_log_retention,磁盘IO,0.7184,0.7184,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,28,log_disk_percentage,磁盘IO,0.717301,0.717301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,29,log_storage_compress_func,磁盘IO,0.715733,0.715733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,30,ob_deterministic_udf_cache_max_size,内存管理,0.71,0.71,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,31,result_cache_max_size,内存管理,0.71,0.71,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,32,range_optimizer_max_mem_size,内存管理,0.707333,0.707333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,33,ob_vector_memory_limit_percentage,内存管理,0.706272,0.706272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,34,audit_log_query_sql,SQL执行,0.7016,0.7016,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,35,ob_query_switch_leader_retry_timeout,SQL执行,0.698933,0.698933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,36,log_storage_compress_all,磁盘IO,0.695733,0.695733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,37,log_transport_compress_all,磁盘IO,0.695733,0.695733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,38,log_transport_compress_func,磁盘IO,0.693067,0.693067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,39,standby_db_fetch_log_rpc_timeout,磁盘IO,0.693067,0.693067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,40,log_disk_size,磁盘IO,0.692005,0.692005,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,41,audit_log_encryption,磁盘IO,0.6884,0.6884,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,42,freeze_trigger_percentage,内存管理,0.687333,0.687333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,43,audit_log_buffer_size,内存管理,0.684667,0.684667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,44,external_table_csv_max_buffer_size,内存管理,0.684667,0.684667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,45,tenant_sql_login_thread_count,内存管理,0.684667,0.684667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,46,tenant_sql_net_thread_count,内存管理,0.684667,0.684667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,47,workers_per_cpu_quota,CPU调度,0.682368,0.682368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,48,sql_plan_management_mode,SQL执行,0.678933,0.678933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,49,clog_sync_time_warn_threshold,磁盘IO,0.671968,0.671968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,50,disk_io_thread_count,磁盘IO,0.671968,0.671968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,51,log_storage_warning_tolerance_time,磁盘IO,0.671968,0.671968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,52,log_storage_warning_trigger_percentage,磁盘IO,0.671968,0.671968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,53,row_compaction_update_limit,磁盘IO,0.671968,0.671968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,54,enable_adaptive_plan_cache,内存管理,0.664667,0.664667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,55,lob_enable_block_cache_threshold,内存管理,0.664667,0.664667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,56,ob_result_cache_evict_percentage,内存管理,0.664667,0.664667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,57,memory_reserved,内存管理,0.663568,0.663568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,58,memstore_limit_percentage,内存管理,0.663568,0.663568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,59,query_memory_limit_percentage,内存管理,0.660939,0.660939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,60,system_memory,内存管理,0.660939,0.660939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,61,attach_shared_sstable_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,62,ddl_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,63,ha_high_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,64,ha_low_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,65,ha_mid_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,66,inc_sstable_upload_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,67,ttl_thread_score,CPU调度,0.658133,0.658133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,68,location_cache_refresh_sql_timeout,SQL执行,0.655168,0.655168,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,69,kv_hbase_client_scanner_timeout_period,SQL执行,0.6536,0.6536,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,70,standby_fetch_log_bandwidth_limit,磁盘IO,0.651968,0.651968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,71,arbitration_degradation_policy,磁盘IO,0.649301,0.649301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,72,datafile_disk_percentage,磁盘IO,0.649301,0.649301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,73,arbitration_timeout,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,74,archive_lag_target,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,75,audit_log_prune_seconds,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,76,audit_log_rotate_on_size,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,77,enable_logonly_replica,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,78,load_data_diagnosis_log_max_size,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,79,ls_gc_delay_time,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,80,mlog_trim_interval,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,81,partition_balance_schedule_interval,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,82,query_response_time_flush,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,83,temporary_file_max_disk_size,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,84,undo_retention,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,85,zone_disk_balance_tolerance_percentage,磁盘IO,0.647733,0.647733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,86,syslog_disk_size,磁盘IO,0.646672,0.646672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,87,default_storage_cache_policy,内存管理,0.642,0.642,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,88,rpc_memory_limit_percentage,内存管理,0.640939,0.640939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,89,memory_limit,内存管理,0.638272,0.638272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,90,memory_limit_percentage,内存管理,0.638272,0.638272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,91,_enable_ddl_worker_isolation,CPU调度,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,92,_parallel_ddl_control,CPU调度,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,93,job_queue_processes,CPU调度,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,94,replica_parallel_migration_mode,CPU调度,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,95,recover_table_concurrency,CPU调度,0.635467,0.635467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,96,px_node_policy,SQL执行,0.6336,0.6336,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,97,open_cursors,SQL执行,0.630933,0.630933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,98,query_response_time_range_base,SQL执行,0.630933,0.630933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,99,query_response_time_stats,SQL执行,0.630933,0.630933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,100,audit_log_enable,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,101,audit_log_format,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,102,audit_log_max_size,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,103,audit_log_path,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,104,audit_log_strategy,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,105,audit_sys_operations,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,106,choose_migration_source_policy,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,107,connection_control_failed_connections_threshold,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,108,connection_control_max_connection_delay,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,109,connection_control_min_connection_delay,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,110,default_micro_block_format_version,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,111,default_table_organization,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,112,enable_lock_priority,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,113,kv_ttl_duty_duration,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,114,max_partition_num,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,115,ob_proxy_readonly_transaction_routing_policy,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,116,spill_compression_codec,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,117,writing_throttling_maximum_duration,磁盘IO,0.627733,0.627733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,118,external_table_disk_cache_max_percentage,磁盘IO,0.626635,0.626635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,119,location_fetch_concurrency,磁盘IO,0.626635,0.626635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,120,location_refresh_thread_count,磁盘IO,0.626635,0.626635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,121,enable_manual_storage_cache_policy,内存管理,0.619333,0.619333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,122,load_vector_index_on_follower,内存管理,0.619333,0.619333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,123,result_cache_max_result,内存管理,0.619333,0.619333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,124,bf_cache_miss_count_threshold,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,125,bf_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,126,cache_wash_threshold,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,127,fuse_row_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,128,index_block_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,129,location_cache_refresh_rpc_timeout,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,130,opt_tab_stat_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,131,plan_cache_evict_interval,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,132,storage_meta_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,133,tablet_ls_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,134,user_block_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,135,user_row_cache_priority,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,136,virtual_table_location_cache_expire_time,内存管理,0.618235,0.618235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,137,default_progressive_merge_num,内存管理,0.616667,0.616667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,138,major_compact_trigger,内存管理,0.616667,0.616667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,139,major_freeze_duty_time,内存管理,0.616667,0.616667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,140,net_thread_count,CPU调度,0.614368,0.614368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,141,_enable_mysql_compatible_dates,SQL执行,0.610933,0.610933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,142,enable_sql_extension,SQL执行,0.610933,0.610933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,143,plsql_code_type,SQL执行,0.610933,0.610933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,144,plsql_debug,SQL执行,0.610933,0.610933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,145,internal_sql_execute_timeout,SQL执行,0.609835,0.609835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,146,approx_count_distinct_precision,磁盘IO,0.605067,0.605067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,147,external_table_io_hole_size,磁盘IO,0.605067,0.605067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,148,external_table_io_range_size,磁盘IO,0.605067,0.605067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,149,max_syslog_file_count,磁盘IO,0.603968,0.603968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,150,server_balance_disk_tolerance_percent,磁盘IO,0.603968,0.603968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,151,syslog_file_uncompressed_count,磁盘IO,0.603968,0.603968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,152,location_cache_refresh_min_interval,内存管理,0.598235,0.598235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,153,_append_update_global_indexes_for_dynamic_partition,磁盘IO,0.597733,0.597733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,154,enable_mlog_auto_maintenance,磁盘IO,0.597733,0.597733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,155,global_index_auto_split_policy,内存管理,0.596667,0.596667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,156,suspend_storage_cache_task,内存管理,0.596667,0.596667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,157,location_cache_cpu_quota,内存管理,0.595568,0.595568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,158,server_balance_cpu_mem_tolerance_percent,内存管理,0.595568,0.595568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,159,auto_split_tablet_size,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,160,enable_ls_leader_balance,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,161,kv_group_commit_batch_size,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,162,kv_group_commit_rw_mode,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,163,max_stale_time_for_weak_consistency,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,164,mds_minor_compact_trigger,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,165,minor_compact_trigger,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,166,ob_encoding_granularity,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,167,storage_rowsets_size,内存管理,0.594,0.594,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,168,large_query_worker_percentage,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,169,server_cpu_quota_max,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,170,server_cpu_quota_min,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,171,sql_login_thread_count,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,172,sql_net_thread_count,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,173,ss_cache_maxsize_percpu,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,174,sync_io_thread_count,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,175,tenant_task_queue_size,CPU调度,0.591701,0.591701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,176,recover_table_dop,CPU调度,0.590133,0.590133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,177,optimizer_index_cost_adj,SQL执行,0.588267,0.588267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,178,plsql_v2_compatibility,SQL执行,0.588267,0.588267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,179,mysql_port,SQL执行,0.587168,0.587168,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,180,data_disk_write_limit_percentage,磁盘IO,0.583968,0.583968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,181,diag_syslog_per_error_limit,磁盘IO,0.583968,0.583968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,182,ob_ratelimit_stat_period,磁盘IO,0.583968,0.583968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,183,syslog_compress_func,磁盘IO,0.583968,0.583968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,184,balancer_log_interval,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,185,data_disk_usage_limit_percentage,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,186,dead_socket_detection_timeout,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,187,enable_rereplication,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,188,enable_syslog_recycle,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,189,migration_disable_time,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,190,sys_bkgd_migration_retry_num,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,191,trace_log_slow_query_watermark,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,192,weak_read_version_refresh_interval,磁盘IO,0.581301,0.581301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,193,kv_transport_compress_threshold,磁盘IO,0.579733,0.579733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,194,io_scheduler_thread_count,CPU调度,0.577072,0.577072,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,195,syslog_sync_size_threshold,磁盘IO,0.576635,0.576635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,196,enable_mv_binlog_minimal_mode,磁盘IO,0.575067,0.575067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,197,_enable_filter_reordering,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,198,_prexec_prepare_with_params,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,199,_system_trig_enabled,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,200,default_load_mode,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,201,default_skip_index_level,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,202,default_table_merge_engine,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,203,default_table_store_format,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,204,direct_load_allow_fallback,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,205,enable_auto_split,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,206,enable_monotonic_weak_read,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,207,enable_ps_parameterize,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,208,json_document_max_depth,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,209,workarea_size_policy,内存管理,0.574,0.574,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,210,autoinc_cache_refresh_interval,内存管理,0.572901,0.572901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,211,enable_major_freeze,内存管理,0.572901,0.572901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,212,ss_cache_max_percentage,内存管理,0.572901,0.572901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,213,sys_bkgd_migration_change_member_list_timeout,内存管理,0.572901,0.572901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,214,global_background_cpu_quota,CPU调度,0.571701,0.571701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,215,balancer_idle_time,内存管理,0.571333,0.571333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,216,enable_rebalance,内存管理,0.571333,0.571333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,217,enable_transfer,内存管理,0.571333,0.571333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,218,ls_scale_out_factor,内存管理,0.571333,0.571333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,219,backup_data_file_size,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,220,enable_gts_standalone,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,221,enable_user_defined_rewrite_rules,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,222,kv_ttl_history_recycle_interval,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,223,merger_check_interval,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,224,package_state_sync_max_size,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,225,schema_history_archive_expire_time,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,226,schema_history_expire_time,CPU调度,0.567467,0.567467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,227,cpu_count,CPU调度,0.566405,0.566405,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,228,rootservice_async_task_queue_size,CPU调度,0.566405,0.566405,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,229,rootservice_async_task_thread_count,CPU调度,0.566405,0.566405,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,230,async_ps_cursor_max_count,SQL执行,0.564501,0.564501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,231,debug_sync_timeout,SQL执行,0.564501,0.564501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,232,enable_sql_audit,SQL执行,0.564501,0.564501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,233,kv_transport_compress_func,SQL执行,0.562933,0.562933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,234,alert_log_level,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,235,config_additional_dir,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,236,enable_async_syslog,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,237,enable_record_trace_log,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,238,enable_rpc_authentication_bypass,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,239,enable_syslog_wf,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,240,logservice_access_point,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,241,min_observer_version,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,242,rpc_client_authentication_method,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,243,rpc_server_authentication_method,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,244,server_balance_critical_disk_waterlevel,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,245,sql_protocol_min_tls_version,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,246,syslog_level,磁盘IO,0.561301,0.561301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,247,_enable_das_batch_rescan_flag,磁盘IO,0.559733,0.559733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,248,compatible,磁盘IO,0.559733,0.559733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,249,enable_database_sharding_none,磁盘IO,0.559733,0.559733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,250,external_kms_info,磁盘IO,0.559733,0.559733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,251,tde_method,磁盘IO,0.559733,0.559733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,252,_bloom_filter_ratio,磁盘IO,0.558635,0.558635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,253,datafile_maxsize,磁盘IO,0.558635,0.558635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,254,datafile_next,磁盘IO,0.558635,0.558635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,255,resource_hard_limit,内存管理,0.552901,0.552901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,256,writing_throttling_trigger_percentage,内存管理,0.551333,0.551333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,257,audit_trail,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,258,default_auto_increment_mode,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,259,default_enable_extended_rowid,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,260,enable_early_lock_release,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,261,enable_kv_ttl,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,262,ob_enable_batched_multi_statement,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,263,ob_enable_java_udf,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,264,ob_enable_python_udf,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,265,ob_ssl_invited_common_names,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,266,sts_credential,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,267,vector_index_optimize_duty_time,CPU调度,0.547467,0.547467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,268,enable_sql_operator_dump,SQL执行,0.544501,0.544501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,269,enable_pl_rich_error_msg,内存管理,0.544,0.544,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,270,zone_deploy_mode,内存管理,0.544,0.544,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,271,_enable_spf_batch_rescan,SQL执行,0.542933,0.542933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,272,_ob_immediate_row_conflict_check,SQL执行,0.542933,0.542933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,273,balancer_task_timeout,SQL执行,0.541835,0.541835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,274,large_query_threshold,SQL执行,0.541835,0.541835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,275,ssl_client_authentication,磁盘IO,0.538635,0.538635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,276,balancer_tolerance_percentage,磁盘IO,0.535968,0.535968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,277,datafile_size,磁盘IO,0.533339,0.533339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,278,dtl_buffer_size,内存管理,0.530235,0.530235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,279,px_task_size,SQL执行,0.521835,0.521835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,280,rpc_timeout,SQL执行,0.521835,0.521835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,281,enable_hbase_rowkey_ttl,CPU调度,0.517467,0.517467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,282,ob_vector_search_strategy,CPU调度,0.517467,0.517467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,283,enable_ddl,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,284,lease_time,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,285,max_string_print_length,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,286,tablet_meta_table_scan_batch_count,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,287,tcp_keepcnt,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,288,tcp_keepidle,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,289,tcp_keepintvl,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,290,trx_2pc_retry_interval,磁盘IO,0.513301,0.513301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,291,all_server_list,内存管理,0.507568,0.507568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,292,leak_mod_to_check,内存管理,0.507568,0.507568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,293,ignore_replay_checksum_error,内存管理,0.504901,0.504901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,294,builtin_db_data_verify_cycle,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,295,enable_ob_error_msg_style,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,296,enable_sys_table_ddl,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,297,enable_sys_unit_standalone,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,298,enable_upgrade_mode,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,299,ls_meta_table_check_interval,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,300,ob_event_history_recycle_interval,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,301,recyclebin_object_expire_time,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,302,rpc_port,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,303,schema_history_recycle_interval,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,304,server_check_interval,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,305,server_permanent_offline_time,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,306,sys_bkgd_net_percentage,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,307,tablet_meta_table_check_interval,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,308,unit_gc_wait_time,CPU调度,0.501035,0.501035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,309,enable_tcp_keepalive,SQL执行,0.499168,0.499168,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,310,data_storage_error_tolerance_time,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,311,data_storage_warning_tolerance_time,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,312,default_compress_func,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,313,enable_ob_ratelimit,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,314,micro_block_merge_verify_level,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,315,ob_java_connector_path,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,316,ob_java_home,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,317,ob_java_opts,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,318,redundancy_level,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,319,ssl_external_kms_info,磁盘IO,0.493301,0.493301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,320,_enable_dbms_job_package,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,321,_ob_enable_pl_dynamic_stack_check,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,322,_use_odps_jni_connector,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,323,cluster,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,324,cluster_id,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,325,default_compress,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,326,enable_cgroup,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,327,enable_dblink,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,328,enable_perf_event,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,329,enable_record_trace_id,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,330,enable_rich_error_msg,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,331,ob_enable_java_env,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,332,ob_enable_utl_http,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,333,ob_python_home,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,334,ob_storage_s3_url_encode_type,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,335,obconfig_url,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,336,plugins_load,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,337,tablet_size,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,338,utl_file_open_max,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,339,zone,CPU调度,0.481035,0.481035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,340,default_row_format,SQL执行,0.476501,0.476501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+MIXED,341,rootservice_ready_check_interval,CPU调度,0.475739,0.475739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,342,rootservice_list,磁盘IO,0.468005,0.468005,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,343,high_priority_net_thread_count,CPU调度,0.463739,0.463739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+MIXED,344,enable_logservice,磁盘IO,0.458635,0.458635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+MIXED,345,enable_global_background_resource_isolation,内存管理,0.424939,0.424939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,346,sql_work_area,内存管理,0.402272,0.402272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+MIXED,347,stack_size,磁盘IO,0.385339,0.385339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,1,log_disk_throttling_maximum_duration,磁盘IO,0.876,0.876,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,2,log_disk_utilization_threshold,磁盘IO,0.842593,0.896,-0.030889,0.030889,-0.022989,0.0158,1,real_feedback_window,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,3,log_disk_utilization_limit_threshold,磁盘IO,0.808202,0.896,0.0013,0.007262,0.0015,0.0004,2,real_feedback_window,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,4,vector_index_memory_saving_mode,内存管理,0.805733,0.805733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,5,memory_chunk_cache_size,内存管理,0.804635,0.804635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,6,enable_clog_encryption,磁盘IO,0.800667,0.800667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,7,standby_db_preferred_upstream_log_region,磁盘IO,0.785333,0.785333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,8,__min_full_resource_pool_memory,内存管理,0.784635,0.784635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,9,clog_io_isolation_mode,磁盘IO,0.784235,0.784235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,enum,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,10,cpu_quota_concurrency,CPU调度,0.7704,0.7704,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,11,px_workers_per_cpu_quota,CPU调度,0.7704,0.7704,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,12,syslog_io_bandwidth_limit,磁盘IO,0.764235,0.764235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,13,log_disk_throttling_percentage,磁盘IO,0.761518,0.785333,0.013534,0.013534,0.007334,-0.0124,1,real_feedback_window,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,14,ob_deterministic_udf_cache_max_size,内存管理,0.7604,0.7604,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,15,result_cache_max_size,内存管理,0.7604,0.7604,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,16,compaction_dag_cnt_limit,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,17,compaction_high_thread_score,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,18,compaction_low_thread_score,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,19,compaction_mid_thread_score,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,20,compaction_schedule_tablet_batch_cnt,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,21,dump_data_dictionary_to_log_interval,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,22,mds_compaction_high_thread_score,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,23,mds_compaction_mid_thread_score,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,24,ob_compaction_schedule_interval,磁盘IO,0.76,0.76,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,25,range_optimizer_max_mem_size,内存管理,0.757733,0.757733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,26,ob_vector_memory_limit_percentage,内存管理,0.756672,0.756672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,27,log_archive_concurrency,CPU调度,0.747733,0.747733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,28,log_restore_concurrency,CPU调度,0.747733,0.747733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,29,audit_log_query_sql,SQL执行,0.7448,0.7448,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,30,ob_query_switch_leader_retry_timeout,SQL执行,0.742133,0.742133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,31,audit_log_compression,磁盘IO,0.74,0.74,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,32,load_data_diagnosis_log_compression,磁盘IO,0.74,0.74,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,33,shared_log_retention,磁盘IO,0.74,0.74,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,34,log_disk_percentage,磁盘IO,0.738901,0.738901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,35,freeze_trigger_percentage,内存管理,0.737733,0.737733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,36,log_storage_compress_func,磁盘IO,0.737333,0.737333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,37,audit_log_buffer_size,内存管理,0.735067,0.735067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,38,external_table_csv_max_buffer_size,内存管理,0.735067,0.735067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,39,tenant_sql_login_thread_count,内存管理,0.735067,0.735067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,40,tenant_sql_net_thread_count,内存管理,0.735067,0.735067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,41,sql_plan_management_mode,SQL执行,0.722133,0.722133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,42,log_storage_compress_all,磁盘IO,0.717333,0.717333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,43,log_transport_compress_all,磁盘IO,0.717333,0.717333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,44,enable_adaptive_plan_cache,内存管理,0.715067,0.715067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,45,lob_enable_block_cache_threshold,内存管理,0.715067,0.715067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,46,ob_result_cache_evict_percentage,内存管理,0.715067,0.715067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,47,log_transport_compress_func,磁盘IO,0.714667,0.714667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,48,standby_db_fetch_log_rpc_timeout,磁盘IO,0.714667,0.714667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,49,memory_reserved,内存管理,0.713968,0.713968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,50,memstore_limit_percentage,内存管理,0.713968,0.713968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,51,log_disk_size,磁盘IO,0.713605,0.713605,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,52,query_memory_limit_percentage,内存管理,0.711339,0.711339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,53,system_memory,内存管理,0.711339,0.711339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,54,audit_log_encryption,磁盘IO,0.71,0.71,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,55,workers_per_cpu_quota,CPU调度,0.703968,0.703968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,56,location_cache_refresh_sql_timeout,SQL执行,0.698368,0.698368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,57,kv_hbase_client_scanner_timeout_period,SQL执行,0.6968,0.6968,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,58,clog_sync_time_warn_threshold,磁盘IO,0.693568,0.693568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,59,disk_io_thread_count,磁盘IO,0.693568,0.693568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,60,log_storage_warning_tolerance_time,磁盘IO,0.693568,0.693568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,61,log_storage_warning_trigger_percentage,磁盘IO,0.693568,0.693568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,62,row_compaction_update_limit,磁盘IO,0.693568,0.693568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,63,default_storage_cache_policy,内存管理,0.6924,0.6924,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,64,rpc_memory_limit_percentage,内存管理,0.691339,0.691339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,65,memory_limit,内存管理,0.688672,0.688672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,66,memory_limit_percentage,内存管理,0.688672,0.688672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,67,attach_shared_sstable_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,68,ddl_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,69,ha_high_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,70,ha_low_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,71,ha_mid_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,72,inc_sstable_upload_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,73,ttl_thread_score,CPU调度,0.679733,0.679733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,74,px_node_policy,SQL执行,0.6768,0.6768,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,75,open_cursors,SQL执行,0.674133,0.674133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,76,query_response_time_range_base,SQL执行,0.674133,0.674133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,77,query_response_time_stats,SQL执行,0.674133,0.674133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,78,standby_fetch_log_bandwidth_limit,磁盘IO,0.673568,0.673568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,79,arbitration_degradation_policy,磁盘IO,0.670901,0.670901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,80,datafile_disk_percentage,磁盘IO,0.670901,0.670901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,81,enable_manual_storage_cache_policy,内存管理,0.669733,0.669733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,82,load_vector_index_on_follower,内存管理,0.669733,0.669733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,83,result_cache_max_result,内存管理,0.669733,0.669733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,84,arbitration_timeout,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,85,archive_lag_target,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,86,audit_log_prune_seconds,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,87,audit_log_rotate_on_size,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,88,enable_logonly_replica,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,89,load_data_diagnosis_log_max_size,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,90,ls_gc_delay_time,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,91,mlog_trim_interval,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,92,partition_balance_schedule_interval,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,93,query_response_time_flush,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,94,temporary_file_max_disk_size,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,95,undo_retention,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,96,zone_disk_balance_tolerance_percentage,磁盘IO,0.669333,0.669333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,97,bf_cache_miss_count_threshold,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,98,bf_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,99,cache_wash_threshold,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,100,fuse_row_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,101,index_block_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,102,location_cache_refresh_rpc_timeout,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,103,opt_tab_stat_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,104,plan_cache_evict_interval,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,105,storage_meta_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,106,tablet_ls_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,107,user_block_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,108,user_row_cache_priority,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,109,virtual_table_location_cache_expire_time,内存管理,0.668635,0.668635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,110,syslog_disk_size,磁盘IO,0.668272,0.668272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,111,default_progressive_merge_num,内存管理,0.667067,0.667067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,112,major_compact_trigger,内存管理,0.667067,0.667067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,113,major_freeze_duty_time,内存管理,0.667067,0.667067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,114,_enable_ddl_worker_isolation,CPU调度,0.659733,0.659733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,115,_parallel_ddl_control,CPU调度,0.659733,0.659733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,116,job_queue_processes,CPU调度,0.659733,0.659733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,117,replica_parallel_migration_mode,CPU调度,0.659733,0.659733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,118,recover_table_concurrency,CPU调度,0.657067,0.657067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,119,_enable_mysql_compatible_dates,SQL执行,0.654133,0.654133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,120,enable_sql_extension,SQL执行,0.654133,0.654133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,121,plsql_code_type,SQL执行,0.654133,0.654133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,122,plsql_debug,SQL执行,0.654133,0.654133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,123,internal_sql_execute_timeout,SQL执行,0.653035,0.653035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,124,audit_log_enable,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,125,audit_log_format,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,126,audit_log_max_size,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,127,audit_log_path,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,128,audit_log_strategy,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,129,audit_sys_operations,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,130,choose_migration_source_policy,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,131,connection_control_failed_connections_threshold,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,132,connection_control_max_connection_delay,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,133,connection_control_min_connection_delay,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,134,default_micro_block_format_version,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,135,default_table_organization,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,136,enable_lock_priority,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,137,kv_ttl_duty_duration,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,138,max_partition_num,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,139,ob_proxy_readonly_transaction_routing_policy,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,140,spill_compression_codec,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,141,writing_throttling_maximum_duration,磁盘IO,0.649333,0.649333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,142,location_cache_refresh_min_interval,内存管理,0.648635,0.648635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,143,external_table_disk_cache_max_percentage,磁盘IO,0.648235,0.648235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,144,location_fetch_concurrency,磁盘IO,0.648235,0.648235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,145,location_refresh_thread_count,磁盘IO,0.648235,0.648235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,146,global_index_auto_split_policy,内存管理,0.647067,0.647067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,147,suspend_storage_cache_task,内存管理,0.647067,0.647067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,148,location_cache_cpu_quota,内存管理,0.645968,0.645968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,149,server_balance_cpu_mem_tolerance_percent,内存管理,0.645968,0.645968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,150,auto_split_tablet_size,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,151,enable_ls_leader_balance,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,152,kv_group_commit_batch_size,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,153,kv_group_commit_rw_mode,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,154,max_stale_time_for_weak_consistency,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,155,mds_minor_compact_trigger,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,156,minor_compact_trigger,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,157,ob_encoding_granularity,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,158,storage_rowsets_size,内存管理,0.6444,0.6444,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,159,net_thread_count,CPU调度,0.635968,0.635968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,160,optimizer_index_cost_adj,SQL执行,0.631467,0.631467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,161,plsql_v2_compatibility,SQL执行,0.631467,0.631467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,162,mysql_port,SQL执行,0.630368,0.630368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,163,approx_count_distinct_precision,磁盘IO,0.626667,0.626667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,164,external_table_io_hole_size,磁盘IO,0.626667,0.626667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,165,external_table_io_range_size,磁盘IO,0.626667,0.626667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,166,max_syslog_file_count,磁盘IO,0.625568,0.625568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,167,server_balance_disk_tolerance_percent,磁盘IO,0.625568,0.625568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,168,syslog_file_uncompressed_count,磁盘IO,0.625568,0.625568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,169,_enable_filter_reordering,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,170,_prexec_prepare_with_params,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,171,_system_trig_enabled,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,172,default_load_mode,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,173,default_skip_index_level,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,174,default_table_merge_engine,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,175,default_table_store_format,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,176,direct_load_allow_fallback,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,177,enable_auto_split,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,178,enable_monotonic_weak_read,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,179,enable_ps_parameterize,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,180,json_document_max_depth,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,181,workarea_size_policy,内存管理,0.6244,0.6244,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,182,autoinc_cache_refresh_interval,内存管理,0.623301,0.623301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,183,enable_major_freeze,内存管理,0.623301,0.623301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,184,ss_cache_max_percentage,内存管理,0.623301,0.623301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,185,sys_bkgd_migration_change_member_list_timeout,内存管理,0.623301,0.623301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,186,balancer_idle_time,内存管理,0.621733,0.621733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,187,enable_rebalance,内存管理,0.621733,0.621733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,188,enable_transfer,内存管理,0.621733,0.621733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,189,ls_scale_out_factor,内存管理,0.621733,0.621733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,190,_append_update_global_indexes_for_dynamic_partition,磁盘IO,0.619333,0.619333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,191,enable_mlog_auto_maintenance,磁盘IO,0.619333,0.619333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,192,large_query_worker_percentage,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,193,server_cpu_quota_max,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,194,server_cpu_quota_min,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,195,sql_login_thread_count,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,196,sql_net_thread_count,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,197,ss_cache_maxsize_percpu,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,198,sync_io_thread_count,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,199,tenant_task_queue_size,CPU调度,0.613301,0.613301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,200,recover_table_dop,CPU调度,0.611733,0.611733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,201,async_ps_cursor_max_count,SQL执行,0.607701,0.607701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,202,debug_sync_timeout,SQL执行,0.607701,0.607701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,203,enable_sql_audit,SQL执行,0.607701,0.607701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,204,kv_transport_compress_func,SQL执行,0.606133,0.606133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,205,data_disk_write_limit_percentage,磁盘IO,0.605568,0.605568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,206,diag_syslog_per_error_limit,磁盘IO,0.605568,0.605568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,207,ob_ratelimit_stat_period,磁盘IO,0.605568,0.605568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,208,syslog_compress_func,磁盘IO,0.605568,0.605568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,209,resource_hard_limit,内存管理,0.603301,0.603301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,210,balancer_log_interval,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,211,data_disk_usage_limit_percentage,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,212,dead_socket_detection_timeout,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,213,enable_rereplication,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,214,enable_syslog_recycle,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,215,migration_disable_time,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,216,sys_bkgd_migration_retry_num,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,217,trace_log_slow_query_watermark,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,218,weak_read_version_refresh_interval,磁盘IO,0.602901,0.602901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,219,writing_throttling_trigger_percentage,内存管理,0.601733,0.601733,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,220,kv_transport_compress_threshold,磁盘IO,0.601333,0.601333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,221,io_scheduler_thread_count,CPU调度,0.598672,0.598672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,222,syslog_sync_size_threshold,磁盘IO,0.598235,0.598235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,223,enable_mv_binlog_minimal_mode,磁盘IO,0.596667,0.596667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,224,enable_pl_rich_error_msg,内存管理,0.5944,0.5944,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,225,zone_deploy_mode,内存管理,0.5944,0.5944,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,226,global_background_cpu_quota,CPU调度,0.593301,0.593301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,227,backup_data_file_size,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,228,enable_gts_standalone,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,229,enable_user_defined_rewrite_rules,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,230,kv_ttl_history_recycle_interval,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,231,merger_check_interval,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,232,package_state_sync_max_size,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,233,schema_history_archive_expire_time,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,234,schema_history_expire_time,CPU调度,0.589067,0.589067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,235,cpu_count,CPU调度,0.588005,0.588005,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,236,rootservice_async_task_queue_size,CPU调度,0.588005,0.588005,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,237,rootservice_async_task_thread_count,CPU调度,0.588005,0.588005,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,238,enable_sql_operator_dump,SQL执行,0.587701,0.587701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,239,_enable_spf_batch_rescan,SQL执行,0.586133,0.586133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,240,_ob_immediate_row_conflict_check,SQL执行,0.586133,0.586133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,241,balancer_task_timeout,SQL执行,0.585035,0.585035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,242,large_query_threshold,SQL执行,0.585035,0.585035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,243,alert_log_level,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,244,config_additional_dir,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,245,enable_async_syslog,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,246,enable_record_trace_log,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,247,enable_rpc_authentication_bypass,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,248,enable_syslog_wf,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,249,logservice_access_point,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,250,min_observer_version,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,251,rpc_client_authentication_method,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,252,rpc_server_authentication_method,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,253,server_balance_critical_disk_waterlevel,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,254,sql_protocol_min_tls_version,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,255,syslog_level,磁盘IO,0.582901,0.582901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,256,_enable_das_batch_rescan_flag,磁盘IO,0.581333,0.581333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,257,compatible,磁盘IO,0.581333,0.581333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,258,enable_database_sharding_none,磁盘IO,0.581333,0.581333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,259,external_kms_info,磁盘IO,0.581333,0.581333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,260,tde_method,磁盘IO,0.581333,0.581333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,261,dtl_buffer_size,内存管理,0.580635,0.580635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,262,_bloom_filter_ratio,磁盘IO,0.580235,0.580235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,263,datafile_maxsize,磁盘IO,0.580235,0.580235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,264,datafile_next,磁盘IO,0.580235,0.580235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,265,audit_trail,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,266,default_auto_increment_mode,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,267,default_enable_extended_rowid,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,268,enable_early_lock_release,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,269,enable_kv_ttl,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,270,ob_enable_batched_multi_statement,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,271,ob_enable_java_udf,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,272,ob_enable_python_udf,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,273,ob_ssl_invited_common_names,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,274,sts_credential,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,275,vector_index_optimize_duty_time,CPU调度,0.569067,0.569067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,276,px_task_size,SQL执行,0.565035,0.565035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,277,rpc_timeout,SQL执行,0.565035,0.565035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,278,ssl_client_authentication,磁盘IO,0.560235,0.560235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,279,all_server_list,内存管理,0.557968,0.557968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,280,leak_mod_to_check,内存管理,0.557968,0.557968,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,281,balancer_tolerance_percentage,磁盘IO,0.557568,0.557568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,282,ignore_replay_checksum_error,内存管理,0.555301,0.555301,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,283,datafile_size,磁盘IO,0.554939,0.554939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,284,enable_tcp_keepalive,SQL执行,0.542368,0.542368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,285,enable_hbase_rowkey_ttl,CPU调度,0.539067,0.539067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,286,ob_vector_search_strategy,CPU调度,0.539067,0.539067,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,287,enable_ddl,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,288,lease_time,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,289,max_string_print_length,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,290,tablet_meta_table_scan_batch_count,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,291,tcp_keepcnt,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,292,tcp_keepidle,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,293,tcp_keepintvl,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,294,trx_2pc_retry_interval,磁盘IO,0.534901,0.534901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,295,builtin_db_data_verify_cycle,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,296,enable_ob_error_msg_style,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,297,enable_sys_table_ddl,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,298,enable_sys_unit_standalone,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,299,enable_upgrade_mode,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,300,ls_meta_table_check_interval,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,301,ob_event_history_recycle_interval,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,302,recyclebin_object_expire_time,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,303,rpc_port,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,304,schema_history_recycle_interval,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,305,server_check_interval,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,306,server_permanent_offline_time,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,307,sys_bkgd_net_percentage,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,308,tablet_meta_table_check_interval,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,309,unit_gc_wait_time,CPU调度,0.522635,0.522635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,310,default_row_format,SQL执行,0.519701,0.519701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLAP,311,data_storage_error_tolerance_time,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,312,data_storage_warning_tolerance_time,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,313,default_compress_func,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,314,enable_ob_ratelimit,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,315,micro_block_merge_verify_level,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,316,ob_java_connector_path,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,317,ob_java_home,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,318,ob_java_opts,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,319,redundancy_level,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,320,ssl_external_kms_info,磁盘IO,0.514901,0.514901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,321,_enable_dbms_job_package,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,322,_ob_enable_pl_dynamic_stack_check,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,323,_use_odps_jni_connector,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,324,cluster,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,325,cluster_id,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,326,default_compress,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,327,enable_cgroup,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,328,enable_dblink,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,329,enable_perf_event,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,330,enable_record_trace_id,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,331,enable_rich_error_msg,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,332,ob_enable_java_env,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,333,ob_enable_utl_http,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,334,ob_python_home,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,335,ob_storage_s3_url_encode_type,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,336,obconfig_url,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,337,plugins_load,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,338,tablet_size,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,339,utl_file_open_max,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,340,zone,CPU调度,0.502635,0.502635,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,341,rootservice_ready_check_interval,CPU调度,0.497339,0.497339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,342,rootservice_list,磁盘IO,0.489605,0.489605,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,343,high_priority_net_thread_count,CPU调度,0.485339,0.485339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLAP,344,enable_logservice,磁盘IO,0.480235,0.480235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLAP,345,enable_global_background_resource_isolation,内存管理,0.475339,0.475339,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,346,sql_work_area,内存管理,0.452672,0.452672,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLAP,347,stack_size,磁盘IO,0.406939,0.406939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,1,log_disk_utilization_threshold,磁盘IO,0.932,0.932,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,2,log_disk_throttling_maximum_duration,磁盘IO,0.912,0.912,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,3,enable_clog_encryption,磁盘IO,0.836667,0.836667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,4,log_disk_utilization_limit_threshold,磁盘IO,0.82967,0.932,-0.00794,0.012601,-0.006264,0.00335,2,real_feedback_window,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,5,log_disk_throttling_percentage,磁盘IO,0.821333,0.821333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,6,standby_db_preferred_upstream_log_region,磁盘IO,0.821333,0.821333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,7,clog_io_isolation_mode,磁盘IO,0.820235,0.820235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,enum,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,8,syslog_io_bandwidth_limit,磁盘IO,0.800235,0.800235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,9,compaction_dag_cnt_limit,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,10,compaction_high_thread_score,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,11,compaction_low_thread_score,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,12,compaction_mid_thread_score,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,13,compaction_schedule_tablet_batch_cnt,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,14,dump_data_dictionary_to_log_interval,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,15,mds_compaction_high_thread_score,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,16,mds_compaction_mid_thread_score,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,17,ob_compaction_schedule_interval,磁盘IO,0.796,0.796,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,18,vector_index_memory_saving_mode,内存管理,0.784133,0.784133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,19,memory_chunk_cache_size,内存管理,0.783035,0.783035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,20,cpu_quota_concurrency,CPU调度,0.7776,0.7776,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,21,px_workers_per_cpu_quota,CPU调度,0.7776,0.7776,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,22,audit_log_compression,磁盘IO,0.776,0.776,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,23,load_data_diagnosis_log_compression,磁盘IO,0.776,0.776,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,24,shared_log_retention,磁盘IO,0.776,0.776,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,25,log_disk_percentage,磁盘IO,0.774901,0.774901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,26,log_storage_compress_func,磁盘IO,0.773333,0.773333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,27,__min_full_resource_pool_memory,内存管理,0.763035,0.763035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,28,log_archive_concurrency,CPU调度,0.754933,0.754933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,29,log_restore_concurrency,CPU调度,0.754933,0.754933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,30,log_storage_compress_all,磁盘IO,0.753333,0.753333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,31,log_transport_compress_all,磁盘IO,0.753333,0.753333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,32,log_transport_compress_func,磁盘IO,0.750667,0.750667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,33,standby_db_fetch_log_rpc_timeout,磁盘IO,0.750667,0.750667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,34,log_disk_size,磁盘IO,0.749605,0.749605,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,35,audit_log_encryption,磁盘IO,0.746,0.746,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,36,ob_deterministic_udf_cache_max_size,内存管理,0.7388,0.7388,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,37,result_cache_max_size,内存管理,0.7388,0.7388,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,38,range_optimizer_max_mem_size,内存管理,0.736133,0.736133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,39,ob_vector_memory_limit_percentage,内存管理,0.735072,0.735072,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,40,clog_sync_time_warn_threshold,磁盘IO,0.729568,0.729568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,41,disk_io_thread_count,磁盘IO,0.729568,0.729568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,42,log_storage_warning_tolerance_time,磁盘IO,0.729568,0.729568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,43,log_storage_warning_trigger_percentage,磁盘IO,0.729568,0.729568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,44,row_compaction_update_limit,磁盘IO,0.729568,0.729568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,45,freeze_trigger_percentage,内存管理,0.716133,0.716133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,46,audit_log_buffer_size,内存管理,0.713467,0.713467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,47,external_table_csv_max_buffer_size,内存管理,0.713467,0.713467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,48,tenant_sql_login_thread_count,内存管理,0.713467,0.713467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,49,tenant_sql_net_thread_count,内存管理,0.713467,0.713467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,50,workers_per_cpu_quota,CPU调度,0.711168,0.711168,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,51,standby_fetch_log_bandwidth_limit,磁盘IO,0.709568,0.709568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,52,audit_log_query_sql,SQL执行,0.7088,0.7088,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,53,arbitration_degradation_policy,磁盘IO,0.706901,0.706901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,54,datafile_disk_percentage,磁盘IO,0.706901,0.706901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,55,ob_query_switch_leader_retry_timeout,SQL执行,0.706133,0.706133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,56,arbitration_timeout,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,57,archive_lag_target,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,58,audit_log_prune_seconds,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,59,audit_log_rotate_on_size,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,60,enable_logonly_replica,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,61,load_data_diagnosis_log_max_size,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,62,ls_gc_delay_time,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,63,mlog_trim_interval,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,64,partition_balance_schedule_interval,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,65,query_response_time_flush,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,66,temporary_file_max_disk_size,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,67,undo_retention,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,68,zone_disk_balance_tolerance_percentage,磁盘IO,0.705333,0.705333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,69,syslog_disk_size,磁盘IO,0.704272,0.704272,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,70,enable_adaptive_plan_cache,内存管理,0.693467,0.693467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,71,lob_enable_block_cache_threshold,内存管理,0.693467,0.693467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,72,ob_result_cache_evict_percentage,内存管理,0.693467,0.693467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,73,memory_reserved,内存管理,0.692368,0.692368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,74,memstore_limit_percentage,内存管理,0.692368,0.692368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,75,query_memory_limit_percentage,内存管理,0.689739,0.689739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,76,system_memory,内存管理,0.689739,0.689739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,77,attach_shared_sstable_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,78,ddl_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,79,ha_high_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,80,ha_low_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,81,ha_mid_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,82,inc_sstable_upload_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,83,ttl_thread_score,CPU调度,0.686933,0.686933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,84,sql_plan_management_mode,SQL执行,0.686133,0.686133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,85,audit_log_enable,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,86,audit_log_format,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,87,audit_log_max_size,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,88,audit_log_path,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,89,audit_log_strategy,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,90,audit_sys_operations,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,91,choose_migration_source_policy,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,92,connection_control_failed_connections_threshold,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,93,connection_control_max_connection_delay,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,94,connection_control_min_connection_delay,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,95,default_micro_block_format_version,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,96,default_table_organization,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,97,enable_lock_priority,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,98,kv_ttl_duty_duration,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,99,max_partition_num,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,100,ob_proxy_readonly_transaction_routing_policy,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,101,spill_compression_codec,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,102,writing_throttling_maximum_duration,磁盘IO,0.685333,0.685333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,103,external_table_disk_cache_max_percentage,磁盘IO,0.684235,0.684235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,104,location_fetch_concurrency,磁盘IO,0.684235,0.684235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,105,location_refresh_thread_count,磁盘IO,0.684235,0.684235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,106,default_storage_cache_policy,内存管理,0.6708,0.6708,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,107,rpc_memory_limit_percentage,内存管理,0.669739,0.669739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,108,memory_limit,内存管理,0.667072,0.667072,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,109,memory_limit_percentage,内存管理,0.667072,0.667072,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,110,_enable_ddl_worker_isolation,CPU调度,0.666933,0.666933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,111,_parallel_ddl_control,CPU调度,0.666933,0.666933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,112,job_queue_processes,CPU调度,0.666933,0.666933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,113,replica_parallel_migration_mode,CPU调度,0.666933,0.666933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,114,recover_table_concurrency,CPU调度,0.664267,0.664267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,115,approx_count_distinct_precision,磁盘IO,0.662667,0.662667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,116,external_table_io_hole_size,磁盘IO,0.662667,0.662667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,117,external_table_io_range_size,磁盘IO,0.662667,0.662667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,118,location_cache_refresh_sql_timeout,SQL执行,0.662368,0.662368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,119,max_syslog_file_count,磁盘IO,0.661568,0.661568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,120,server_balance_disk_tolerance_percent,磁盘IO,0.661568,0.661568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,121,syslog_file_uncompressed_count,磁盘IO,0.661568,0.661568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,122,kv_hbase_client_scanner_timeout_period,SQL执行,0.6608,0.6608,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,123,_append_update_global_indexes_for_dynamic_partition,磁盘IO,0.655333,0.655333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,124,enable_mlog_auto_maintenance,磁盘IO,0.655333,0.655333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,125,enable_manual_storage_cache_policy,内存管理,0.648133,0.648133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,126,load_vector_index_on_follower,内存管理,0.648133,0.648133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,127,result_cache_max_result,内存管理,0.648133,0.648133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,128,bf_cache_miss_count_threshold,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,129,bf_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,130,cache_wash_threshold,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,131,fuse_row_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,132,index_block_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,133,location_cache_refresh_rpc_timeout,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,134,opt_tab_stat_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,135,plan_cache_evict_interval,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,136,storage_meta_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,137,tablet_ls_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,138,user_block_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,139,user_row_cache_priority,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,140,virtual_table_location_cache_expire_time,内存管理,0.647035,0.647035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,141,default_progressive_merge_num,内存管理,0.645467,0.645467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,142,major_compact_trigger,内存管理,0.645467,0.645467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,143,major_freeze_duty_time,内存管理,0.645467,0.645467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,144,net_thread_count,CPU调度,0.643168,0.643168,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,145,data_disk_write_limit_percentage,磁盘IO,0.641568,0.641568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,146,diag_syslog_per_error_limit,磁盘IO,0.641568,0.641568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,147,ob_ratelimit_stat_period,磁盘IO,0.641568,0.641568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,148,syslog_compress_func,磁盘IO,0.641568,0.641568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,149,px_node_policy,SQL执行,0.6408,0.6408,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,150,balancer_log_interval,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,151,data_disk_usage_limit_percentage,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,152,dead_socket_detection_timeout,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,153,enable_rereplication,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,154,enable_syslog_recycle,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,155,migration_disable_time,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,156,sys_bkgd_migration_retry_num,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,157,trace_log_slow_query_watermark,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,158,weak_read_version_refresh_interval,磁盘IO,0.638901,0.638901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,159,open_cursors,SQL执行,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,160,query_response_time_range_base,SQL执行,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,161,query_response_time_stats,SQL执行,0.638133,0.638133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,162,kv_transport_compress_threshold,磁盘IO,0.637333,0.637333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,163,syslog_sync_size_threshold,磁盘IO,0.634235,0.634235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,164,enable_mv_binlog_minimal_mode,磁盘IO,0.632667,0.632667,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,165,location_cache_refresh_min_interval,内存管理,0.627035,0.627035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,166,global_index_auto_split_policy,内存管理,0.625467,0.625467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,167,suspend_storage_cache_task,内存管理,0.625467,0.625467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,168,location_cache_cpu_quota,内存管理,0.624368,0.624368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,169,server_balance_cpu_mem_tolerance_percent,内存管理,0.624368,0.624368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,170,auto_split_tablet_size,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,171,enable_ls_leader_balance,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,172,kv_group_commit_batch_size,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,173,kv_group_commit_rw_mode,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,174,max_stale_time_for_weak_consistency,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,175,mds_minor_compact_trigger,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,176,minor_compact_trigger,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,177,ob_encoding_granularity,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,178,storage_rowsets_size,内存管理,0.6228,0.6228,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,179,large_query_worker_percentage,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,180,server_cpu_quota_max,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,181,server_cpu_quota_min,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,182,sql_login_thread_count,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,183,sql_net_thread_count,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,184,ss_cache_maxsize_percpu,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,185,sync_io_thread_count,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,186,tenant_task_queue_size,CPU调度,0.620501,0.620501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,187,recover_table_dop,CPU调度,0.618933,0.618933,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,188,alert_log_level,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,189,config_additional_dir,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,190,enable_async_syslog,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,191,enable_record_trace_log,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,192,enable_rpc_authentication_bypass,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,193,enable_syslog_wf,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,194,logservice_access_point,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,195,min_observer_version,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,196,rpc_client_authentication_method,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,197,rpc_server_authentication_method,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,198,server_balance_critical_disk_waterlevel,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,199,sql_protocol_min_tls_version,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,200,syslog_level,磁盘IO,0.618901,0.618901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,201,_enable_mysql_compatible_dates,SQL执行,0.618133,0.618133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,202,enable_sql_extension,SQL执行,0.618133,0.618133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,203,plsql_code_type,SQL执行,0.618133,0.618133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,204,plsql_debug,SQL执行,0.618133,0.618133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,205,_enable_das_batch_rescan_flag,磁盘IO,0.617333,0.617333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,206,compatible,磁盘IO,0.617333,0.617333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,207,enable_database_sharding_none,磁盘IO,0.617333,0.617333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,208,external_kms_info,磁盘IO,0.617333,0.617333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,209,tde_method,磁盘IO,0.617333,0.617333,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,210,internal_sql_execute_timeout,SQL执行,0.617035,0.617035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,211,_bloom_filter_ratio,磁盘IO,0.616235,0.616235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,212,datafile_maxsize,磁盘IO,0.616235,0.616235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,213,datafile_next,磁盘IO,0.616235,0.616235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,214,io_scheduler_thread_count,CPU调度,0.605872,0.605872,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,215,_enable_filter_reordering,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,216,_prexec_prepare_with_params,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,217,_system_trig_enabled,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,218,default_load_mode,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,219,default_skip_index_level,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,220,default_table_merge_engine,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,221,default_table_store_format,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,222,direct_load_allow_fallback,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,223,enable_auto_split,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,224,enable_monotonic_weak_read,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,225,enable_ps_parameterize,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,226,json_document_max_depth,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,227,workarea_size_policy,内存管理,0.6028,0.6028,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,228,autoinc_cache_refresh_interval,内存管理,0.601701,0.601701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,229,enable_major_freeze,内存管理,0.601701,0.601701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,230,ss_cache_max_percentage,内存管理,0.601701,0.601701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,231,sys_bkgd_migration_change_member_list_timeout,内存管理,0.601701,0.601701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,232,global_background_cpu_quota,CPU调度,0.600501,0.600501,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,233,balancer_idle_time,内存管理,0.600133,0.600133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,234,enable_rebalance,内存管理,0.600133,0.600133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,235,enable_transfer,内存管理,0.600133,0.600133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,236,ls_scale_out_factor,内存管理,0.600133,0.600133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,237,backup_data_file_size,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,238,enable_gts_standalone,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,239,enable_user_defined_rewrite_rules,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,240,kv_ttl_history_recycle_interval,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,241,merger_check_interval,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,242,package_state_sync_max_size,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,243,schema_history_archive_expire_time,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,244,schema_history_expire_time,CPU调度,0.596267,0.596267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,245,ssl_client_authentication,磁盘IO,0.596235,0.596235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,246,optimizer_index_cost_adj,SQL执行,0.595467,0.595467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,247,plsql_v2_compatibility,SQL执行,0.595467,0.595467,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,248,cpu_count,CPU调度,0.595205,0.595205,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,249,rootservice_async_task_queue_size,CPU调度,0.595205,0.595205,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,250,rootservice_async_task_thread_count,CPU调度,0.595205,0.595205,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,251,mysql_port,SQL执行,0.594368,0.594368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,252,balancer_tolerance_percentage,磁盘IO,0.593568,0.593568,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,253,datafile_size,磁盘IO,0.590939,0.590939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,254,resource_hard_limit,内存管理,0.581701,0.581701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,255,writing_throttling_trigger_percentage,内存管理,0.580133,0.580133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,256,audit_trail,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,257,default_auto_increment_mode,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,258,default_enable_extended_rowid,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,259,enable_early_lock_release,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,260,enable_kv_ttl,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,261,ob_enable_batched_multi_statement,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,262,ob_enable_java_udf,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,263,ob_enable_python_udf,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,264,ob_ssl_invited_common_names,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,265,sts_credential,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,266,vector_index_optimize_duty_time,CPU调度,0.576267,0.576267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,267,enable_pl_rich_error_msg,内存管理,0.5728,0.5728,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,268,zone_deploy_mode,内存管理,0.5728,0.5728,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,269,async_ps_cursor_max_count,SQL执行,0.571701,0.571701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,270,debug_sync_timeout,SQL执行,0.571701,0.571701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,271,enable_sql_audit,SQL执行,0.571701,0.571701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,272,enable_ddl,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,273,lease_time,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,274,max_string_print_length,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,275,tablet_meta_table_scan_batch_count,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,276,tcp_keepcnt,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,277,tcp_keepidle,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,278,tcp_keepintvl,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,279,trx_2pc_retry_interval,磁盘IO,0.570901,0.570901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,280,kv_transport_compress_func,SQL执行,0.570133,0.570133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,281,dtl_buffer_size,内存管理,0.559035,0.559035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,282,enable_sql_operator_dump,SQL执行,0.551701,0.551701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,283,data_storage_error_tolerance_time,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,284,data_storage_warning_tolerance_time,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,285,default_compress_func,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,286,enable_ob_ratelimit,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,287,micro_block_merge_verify_level,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,288,ob_java_connector_path,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,289,ob_java_home,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,290,ob_java_opts,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,291,redundancy_level,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,292,ssl_external_kms_info,磁盘IO,0.550901,0.550901,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,293,_enable_spf_batch_rescan,SQL执行,0.550133,0.550133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,294,_ob_immediate_row_conflict_check,SQL执行,0.550133,0.550133,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,295,balancer_task_timeout,SQL执行,0.549035,0.549035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,296,large_query_threshold,SQL执行,0.549035,0.549035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,297,enable_hbase_rowkey_ttl,CPU调度,0.546267,0.546267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,298,ob_vector_search_strategy,CPU调度,0.546267,0.546267,0.0,0.0,0.0,0.0,0,week4_static_prior,LOW,YES,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,299,all_server_list,内存管理,0.536368,0.536368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,300,leak_mod_to_check,内存管理,0.536368,0.536368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,301,ignore_replay_checksum_error,内存管理,0.533701,0.533701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,302,builtin_db_data_verify_cycle,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,303,enable_ob_error_msg_style,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,304,enable_sys_table_ddl,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,305,enable_sys_unit_standalone,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,306,enable_upgrade_mode,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,307,ls_meta_table_check_interval,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,308,ob_event_history_recycle_interval,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,309,recyclebin_object_expire_time,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,310,rpc_port,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,311,schema_history_recycle_interval,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,312,server_check_interval,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,313,server_permanent_offline_time,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,314,sys_bkgd_net_percentage,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,315,tablet_meta_table_check_interval,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,316,unit_gc_wait_time,CPU调度,0.529835,0.529835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,317,px_task_size,SQL执行,0.529035,0.529035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,318,rpc_timeout,SQL执行,0.529035,0.529035,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,319,rootservice_list,磁盘IO,0.525605,0.525605,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,320,enable_logservice,磁盘IO,0.516235,0.516235,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,321,_enable_dbms_job_package,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,322,_ob_enable_pl_dynamic_stack_check,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,323,_use_odps_jni_connector,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,324,cluster,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,325,cluster_id,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,326,default_compress,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,327,enable_cgroup,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,328,enable_dblink,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,329,enable_perf_event,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,330,enable_record_trace_id,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,331,enable_rich_error_msg,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,332,ob_enable_java_env,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,333,ob_enable_utl_http,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,334,ob_python_home,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,335,ob_storage_s3_url_encode_type,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,336,obconfig_url,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,337,plugins_load,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,338,tablet_size,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,339,utl_file_open_max,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,340,zone,CPU调度,0.509835,0.509835,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,341,enable_tcp_keepalive,SQL执行,0.506368,0.506368,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,bool,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,342,rootservice_ready_check_interval,CPU调度,0.504539,0.504539,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,343,high_priority_net_thread_count,CPU调度,0.492539,0.492539,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,并发调度和后台线程会影响事务排队与大查询执行资源。
+OLTP,344,default_row_format,SQL执行,0.483701,0.483701,0.0,0.0,0.0,0.0,0,week4_static_prior,MEDIUM,UNKNOWN,numeric,SQL 审计、计划和长查询调度对复杂查询更敏感。
+OLTP,345,enable_global_background_resource_isolation,内存管理,0.453739,0.453739,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,bool,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。
+OLTP,346,stack_size,磁盘IO,0.442939,0.442939,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,日志写入、刷盘和 IO 隔离对写事务路径更敏感。
+OLTP,347,sql_work_area,内存管理,0.431072,0.431072,0.0,0.0,0.0,0.0,0,week4_static_prior,HIGH,UNKNOWN,numeric,内存水位、缓存和冻结行为会影响写入路径与大查询中间结果。

@@ -1,0 +1,20 @@
+[
+  {
+    "trial_id": "trial_019",
+    "parameter_name": "log_disk_throttling_percentage",
+    "current_value": "60.0",
+    "candidate_value": "52",
+    "safe_min": "48.0",
+    "safe_max": "72.0",
+    "sensitivity_level": "MEDIUM",
+    "risk_level": "LOW",
+    "requires_approval": "0",
+    "meaning": "日志盘写入限流触发阈值，100 表示关闭 writing limit。",
+    "adjustment_reason": "多目标 BO 将该候选放入 Pareto 集：预计 qps_gain=0.017356，p95_reduction=0.014111，reward=0.018593，resource_cost_proxy=0.210276。",
+    "expected_effect": "影响日志写入限流触发时机，对延迟和吞吐波动敏感。",
+    "risk_notice": "调低可能更早限流，调高可能放大日志盘压力；需要结合噪声地板重复验证。",
+    "noise_floor_notice": "已有重复测试：reward_mean=-0.024702，95% 噪声带约 0.049291。若单次收益小于该噪声带，不应认定为稳定提升。",
+    "rollback_plan": "执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。",
+    "execution_advice": "建议由 B4 每次只执行 1 个参数变更，至少重复 3 次后再判断收益是否超过噪声地板。"
+  }
+]

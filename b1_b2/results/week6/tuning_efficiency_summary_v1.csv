@@ -1,0 +1,4 @@
+policy,evaluated_real_trials,best_reward,steps_to_best,mean_reward_top3,step_reduction_vs_random
+random_replay_baseline,8,0.013534,3,-0.005466,0.0
+contextual_bandit_replay,8,0.013534,7,-0.002439,-1.333333
+multi_objective_bo_replay,8,0.013534,7,-0.002439,-1.333333

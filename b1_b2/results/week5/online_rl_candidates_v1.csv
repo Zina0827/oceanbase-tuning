@@ -1,0 +1,7 @@
+rank,trial_id,workload_type,parameter_name,old_value,new_value,safe_min,safe_max,predicted_reward,selection_reason
+1,trial_019,OLTP,log_disk_throttling_percentage,60.0,52,48.0,72.0,0.009393,contextual_bandit_score_after_safety_gate
+2,trial_022,OLAP,log_disk_throttling_percentage,60.0,68,48.0,72.0,-0.008717,contextual_bandit_score_after_safety_gate
+3,trial_020,OLTP,log_disk_throttling_percentage,60.0,68,48.0,72.0,-0.009256,contextual_bandit_score_after_safety_gate
+4,trial_007,OLTP,log_disk_utilization_threshold,80.0,69,62.0,98.0,-0.009343,contextual_bandit_score_after_safety_gate
+5,trial_023,MIXED,log_disk_throttling_percentage,60.0,52,48.0,72.0,-0.022433,contextual_bandit_score_after_safety_gate
+6,trial_010,OLAP,log_disk_utilization_threshold,80.0,91,62.0,98.0,-0.025899,contextual_bandit_score_after_safety_gate

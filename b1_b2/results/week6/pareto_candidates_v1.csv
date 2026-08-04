@@ -1,0 +1,2 @@
+pareto_rank,trial_id,workload_type,parameter_name,old_value,new_value,safe_min,safe_max,sensitivity_score,qps_gain_mu,qps_gain_std,p95_reduction_mu,p95_reduction_std,reward_mu,reward_std,resource_cost_proxy,acquisition_score
+1,trial_019,OLTP,log_disk_throttling_percentage,60.0,52,48.0,72.0,0.630827,0.017356,0.02585,0.014111,0.041053,0.018593,0.028975,0.210276,0.02491

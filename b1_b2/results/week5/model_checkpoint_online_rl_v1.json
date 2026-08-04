@@ -1,0 +1,37 @@
+{
+  "algorithm": "weighted_ridge_contextual_bandit",
+  "feature_names": [
+    "bias",
+    "workload_oltp",
+    "workload_olap",
+    "workload_mixed",
+    "current_norm",
+    "new_norm",
+    "delta_norm",
+    "importance_score",
+    "before_throughput_norm",
+    "before_p95_norm",
+    "is_limit_threshold",
+    "is_utilization_threshold",
+    "is_throttling_percentage"
+  ],
+  "weights": [
+    0.0024898504138272564,
+    0.011258912451746171,
+    0.011797656206846682,
+    -0.020566718244765584,
+    0.0012449252069136325,
+    -0.013364106265832095,
+    -0.014609031472745705,
+    0.0012641651716845525,
+    -0.020231173157573116,
+    0.010064453475332115,
+    0.0026249961287737973,
+    -0.008978722220056957,
+    0.008843576505110409
+  ],
+  "ridge": 1.0,
+  "train_samples": 14,
+  "mse": 0.0002421,
+  "trained_at": "2026-07-30T15:45:29"
+}

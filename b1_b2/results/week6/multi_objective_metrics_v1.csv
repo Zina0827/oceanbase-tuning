@@ -1,0 +1,2 @@
+trained_at,algorithm,real_samples,offline_samples,total_training_samples,accepted_candidates,pareto_candidates,objectives,dry_run
+2026-07-31T15:28:08,gaussian_process_multi_objective_bo_v1,8,6,14,18,1,"qps_gain,p95_reduction,reward,resource_cost_proxy",True

@@ -1,0 +1,9 @@
+window_id,workload_type,parameter_name,window_size,trial_ids,avg_reward,avg_abs_reward,avg_throughput_gain,avg_p95_latency_change,avg_delta_norm,latest_ended_at
+log_disk_throttling_percentage_OLAP_001,OLAP,log_disk_throttling_percentage,1,trial_021,0.013534,0.013534,0.007334,-0.0124,-0.333333,2026-07-30T15:44:57
+log_disk_utilization_limit_threshold_MIXED_001,MIXED,log_disk_utilization_limit_threshold,1,trial_005,-0.023971,0.023971,-0.014171,0.0196,-0.375,2026-07-30T09:39:45
+log_disk_utilization_limit_threshold_MIXED_002,MIXED,log_disk_utilization_limit_threshold,2,trial_005|trial_006,-0.048854,0.048854,-0.028404,0.0409,0.0,2026-07-30T09:40:17
+log_disk_utilization_limit_threshold_OLAP_001,OLAP,log_disk_utilization_limit_threshold,1,trial_003,0.008562,0.008562,0.007462,-0.0022,-0.375,2026-07-30T09:38:41
+log_disk_utilization_limit_threshold_OLAP_002,OLAP,log_disk_utilization_limit_threshold,2,trial_003|trial_004,0.0013,0.007262,0.0015,0.0004,0.0,2026-07-30T09:39:13
+log_disk_utilization_limit_threshold_OLTP_001,OLTP,log_disk_utilization_limit_threshold,1,trial_001,0.004662,0.004662,0.003012,-0.0033,-0.375,2026-07-29T16:25:50
+log_disk_utilization_limit_threshold_OLTP_002,OLTP,log_disk_utilization_limit_threshold,2,trial_001|trial_002,-0.00794,0.012601,-0.006264,0.00335,0.0,2026-07-29T16:33:12
+log_disk_utilization_threshold_OLAP_001,OLAP,log_disk_utilization_threshold,1,trial_009,-0.030889,0.030889,-0.022989,0.0158,-0.305556,2026-07-30T15:45:29

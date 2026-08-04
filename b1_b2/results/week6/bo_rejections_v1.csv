@@ -1,0 +1,13 @@
+trial_id,parameter_name,new_value,reject_reason
+trial_013,log_disk_throttling_maximum_duration,1.6,not_in_bo_allowlist
+trial_014,log_disk_throttling_maximum_duration,2.4,not_in_bo_allowlist
+trial_015,log_disk_throttling_maximum_duration,1.6,not_in_bo_allowlist
+trial_016,log_disk_throttling_maximum_duration,2.4,not_in_bo_allowlist
+trial_017,log_disk_throttling_maximum_duration,1.6,not_in_bo_allowlist
+trial_018,log_disk_throttling_maximum_duration,2.4,not_in_bo_allowlist
+trial_025,cpu_quota_concurrency,1.625,not_in_bo_allowlist
+trial_026,cpu_quota_concurrency,6.375,not_in_bo_allowlist
+trial_027,cpu_quota_concurrency,1.625,not_in_bo_allowlist
+trial_028,cpu_quota_concurrency,6.375,not_in_bo_allowlist
+trial_029,cpu_quota_concurrency,1.625,not_in_bo_allowlist
+trial_030,cpu_quota_concurrency,6.375,not_in_bo_allowlist
