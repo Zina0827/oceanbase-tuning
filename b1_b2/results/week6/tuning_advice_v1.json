@@ -15,6 +15,12 @@
     "risk_notice": "调低可能更早限流，调高可能放大日志盘压力；需要结合噪声地板重复验证。",
     "noise_floor_notice": "已有重复测试：reward_mean=-0.024702，95% 噪声带约 0.049291。若单次收益小于该噪声带，不应认定为稳定提升。",
     "rollback_plan": "执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。",
-    "execution_advice": "建议由 B4 每次只执行 1 个参数变更，至少重复 3 次后再判断收益是否超过噪声地板。"
+    "execution_advice": "建议由 B4 每次只执行 1 个参数变更，至少重复 3 次后再判断收益是否超过噪声地板。",
+    "llm_provider": "ollama",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_prompt": "{\n  \"task\": \"你是 OceanBase 数据库调优助手。请基于候选参数、安全边界、噪声地板和真实验证边界，生成一段中文调优建议。\",\n  \"requirements\": [\n    \"只输出一段 180 字以内的中文建议，不要输出标题、分隔线或 Markdown 小节\",\n    \"必须说明参数调整原因\",\n    \"必须说明预期效果\",\n    \"必须说明风险提示\",\n    \"必须说明回滚方案\",\n    \"不能把 BO 预测或 simulation 结果说成真实收益\",\n    \"如果收益小于噪声地板，要提醒继续重复验证或回滚\"\n  ],\n  \"candidate\": {\n    \"trial_id\": \"trial_019\",\n    \"parameter_name\": \"log_disk_throttling_percentage\",\n    \"current_value\": \"60.0\",\n    \"candidate_value\": \"52\",\n    \"safe_min\": \"48.0\",\n    \"safe_max\": \"72.0\",\n    \"sensitivity_level\": \"MEDIUM\",\n    \"risk_level\": \"LOW\",\n    \"requires_approval\": \"0\",\n    \"meaning\": \"日志盘写入限流触发阈值，100 表示关闭 writing limit。\",\n    \"adjustment_reason\": \"多目标 BO 将该候选放入 Pareto 集：预计 qps_gain=0.017356，p95_reduction=0.014111，reward=0.018593，resource_cost_proxy=0.210276。\",\n    \"expected_effect\": \"影响日志写入限流触发时机，对延迟和吞吐波动敏感。\",\n    \"risk_notice\": \"调低可能更早限流，调高可能放大日志盘压力；需要结合噪声地板重复验证。\",\n    \"noise_floor_notice\": \"已有重复测试：reward_mean=-0.024702，95% 噪声带约 0.049291。若单次收益小于该噪声带，不应认定为稳定提升。\",\n    \"rollback_plan\": \"执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。\",\n    \"execution_advice\": \"建议由 B4 每次只执行 1 个参数变更，至少重复 3 次后再判断收益是否超过噪声地板。\"\n  }\n}",
+    "natural_language_advice": "日志盘写入限流触发阈值调整为52%，预期效果是影响日志写入限流触发时机，对延迟和吞吐波动敏感。风险提示：调低可能更早限流，调高可能放大日志盘压力；需要结合噪声地板重复验证。建议由B4 每次只执行1个参数变更，至少重复3次后再判断收益是否超过噪声地板。 执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。 该建议基于 BO 候选和当前验证数据生成，不能直接视为稳定真实收益。",
+    "advice_source": "open_source_llm_with_safety_postprocess",
+    "llm_provider_status": "ollama_success"
   }
 ]

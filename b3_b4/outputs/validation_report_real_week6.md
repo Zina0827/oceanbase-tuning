@@ -2,7 +2,7 @@
 
 - experiment_id: `real_week6`
 - 执行人: Huang
-- 执行时间: 2026-08-05 14:15:15
+- 执行时间: 2026-08-05 16:46:41
 - 运行模式: `simulation`（simulation=基于 B2 预期收益+真实 baseline 推算；real=连独立测试租户实跑）
 - 输入: B2 调优建议 `inputs/b2_tuning_recommendations_real_week4.csv`，baseline 性能 `inputs/baseline_perf/param_perf_dataset_real.csv`
 

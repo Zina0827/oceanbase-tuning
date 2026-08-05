@@ -1,0 +1,15 @@
+{
+  "strategy": "rolling_robust_mad_threshold_plus_attention_contribution_v1",
+  "scenario_count": 10,
+  "metric_count": 12,
+  "total_points": 360,
+  "ground_truth_anomaly_points": 60,
+  "detected_anomaly_points": 60,
+  "threshold": 0.32248,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "data_status": "synthetic_scenario_suite_for_final_demo"
+}

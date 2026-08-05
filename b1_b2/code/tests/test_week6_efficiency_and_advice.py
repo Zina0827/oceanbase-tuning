@@ -53,3 +53,52 @@ def test_significance_hint_uses_matching_noise_floor():
 
     assert "reward_mean=-0.010000" in hint
     assert "噪声带" in hint
+
+
+def test_template_provider_marks_fallback_source():
+    items = [
+        {
+            "trial_id": "trial_x",
+            "parameter_name": "log_disk_throttling_percentage",
+            "current_value": "60",
+            "candidate_value": "52",
+            "risk_notice": "调低可能更早限流。",
+            "noise_floor_notice": "收益需要重复验证。",
+            "rollback_plan": "执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。",
+        }
+    ]
+
+    enriched = advice.enrich_with_open_source_llm(items, provider="template", model="local", base_url="")
+
+    assert enriched[0]["advice_source"] == "local_template_fallback"
+    assert enriched[0]["llm_provider_status"] == "template_forced"
+    assert "自然语言" not in enriched[0]["natural_language_advice"]
+    assert "log_disk_throttling_percentage" in enriched[0]["natural_language_advice"]
+
+
+def test_llm_prompt_contains_safety_requirements():
+    prompt = advice.build_llm_prompt(
+        {
+            "parameter_name": "p",
+            "candidate_value": "1",
+            "noise_floor_notice": "noise",
+            "rollback_plan": "rollback",
+        }
+    )
+
+    assert "不能把 BO 预测或 simulation 结果说成真实收益" in prompt
+    assert "回滚方案" in prompt
+
+
+def test_safety_postprocess_adds_missing_rollback():
+    text, changed = advice.apply_safety_postprocess(
+        "建议小步调整，并观察延迟和吞吐变化。",
+        {
+            "rollback_plan": "执行后必须回滚到 60，并通过 SHOW PARAMETERS 查询确认。",
+            "noise_floor_notice": "若单次收益小于噪声带，不应认定为稳定提升。",
+        },
+    )
+
+    assert changed is True
+    assert "回滚到 60" in text
+    assert "噪声带" in text

@@ -10,7 +10,7 @@
 | pareto_candidates | True | - | PASS |
 | safety_boundary | True | - | PASS |
 | bo_rejections | True | - | PASS |
-| python_env | True | python=3.10.0 pandas=2.3.3 | INFO |
+| python_env | True | python=3.9.6 pandas=2.3.3 | INFO |
 
 ## 2. 多场景兼容性（test_case_manager 里的每个场景各跑一次）
 

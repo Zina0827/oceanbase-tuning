@@ -1,0 +1,301 @@
+anomaly_id,timestamp,scenario_id,anomaly_type,metric_name,rank,attention_weight,contribution,causal_path,affected_scope,action_hint
+a3_20260805_091600,2026-08-05 09:16:00,S01,cpu_saturation,cpu_usage,1,0.217692,0.240199,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_091600,2026-08-05 09:16:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.217692,0.240199,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_091600,2026-08-05 09:16:00,S01,cpu_saturation,thread_queue_len,3,0.217692,0.240199,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_091600,2026-08-05 09:16:00,S01,cpu_saturation,clog_sync_latency_ms,4,0.035532,0.039206,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_091600,2026-08-05 09:16:00,S01,cpu_saturation,latency_ms,5,0.217692,0.240199,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_091700,2026-08-05 09:17:00,S01,cpu_saturation,cpu_usage,1,0.227821,0.241967,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_091700,2026-08-05 09:17:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.227821,0.241967,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_091700,2026-08-05 09:17:00,S01,cpu_saturation,thread_queue_len,3,0.227821,0.241967,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_091700,2026-08-05 09:17:00,S01,cpu_saturation,latency_ms,4,0.227821,0.241967,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_091700,2026-08-05 09:17:00,S01,cpu_saturation,qps,5,0.030252,0.03213,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_091800,2026-08-05 09:18:00,S01,cpu_saturation,cpu_usage,1,0.226335,0.242954,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_091800,2026-08-05 09:18:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.226335,0.242954,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_091800,2026-08-05 09:18:00,S01,cpu_saturation,thread_queue_len,3,0.226335,0.242954,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_091800,2026-08-05 09:18:00,S01,cpu_saturation,network_rtt_ms,4,0.026255,0.028183,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_091800,2026-08-05 09:18:00,S01,cpu_saturation,latency_ms,5,0.226335,0.242954,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_091900,2026-08-05 09:19:00,S01,cpu_saturation,cpu_usage,1,0.237137,0.24539,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_091900,2026-08-05 09:19:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.237137,0.24539,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_091900,2026-08-05 09:19:00,S01,cpu_saturation,thread_queue_len,3,0.237137,0.24539,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_091900,2026-08-05 09:19:00,S01,cpu_saturation,memory_usage,4,0.017821,0.018441,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_091900,2026-08-05 09:19:00,S01,cpu_saturation,latency_ms,5,0.237137,0.24539,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_092000,2026-08-05 09:20:00,S01,cpu_saturation,cpu_usage,1,0.230451,0.244144,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_092000,2026-08-05 09:20:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.230451,0.244144,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_092000,2026-08-05 09:20:00,S01,cpu_saturation,thread_queue_len,3,0.230451,0.244144,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_092000,2026-08-05 09:20:00,S01,cpu_saturation,network_rtt_ms,4,0.02211,0.023424,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_092000,2026-08-05 09:20:00,S01,cpu_saturation,latency_ms,5,0.230451,0.244144,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_092100,2026-08-05 09:21:00,S01,cpu_saturation,cpu_usage,1,0.217385,0.241101,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_092100,2026-08-05 09:21:00,S01,cpu_saturation,tenant_cpu_wait_ms,2,0.217385,0.241101,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_092100,2026-08-05 09:21:00,S01,cpu_saturation,thread_queue_len,3,0.217385,0.241101,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_092100,2026-08-05 09:21:00,S01,cpu_saturation,latency_ms,4,0.217385,0.241101,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_092100,2026-08-05 09:21:00,S01,cpu_saturation,qps,5,0.032095,0.035596,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_095200,2026-08-05 09:52:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.284174,0.314694,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095200,2026-08-05 09:52:00,S02,io_wait_spike,io_wait,2,0.284174,0.314694,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095200,2026-08-05 09:52:00,S02,io_wait_spike,memory_usage,3,0.026838,0.02972,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_095200,2026-08-05 09:52:00,S02,io_wait_spike,latency_ms,4,0.284174,0.314694,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_095200,2026-08-05 09:52:00,S02,io_wait_spike,qps,5,0.023656,0.026197,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_095300,2026-08-05 09:53:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.292006,0.314172,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095300,2026-08-05 09:53:00,S02,io_wait_spike,io_wait,2,0.292006,0.314172,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095300,2026-08-05 09:53:00,S02,io_wait_spike,cpu_usage,3,0.0332,0.03572,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_095300,2026-08-05 09:53:00,S02,io_wait_spike,disk_usage,4,0.020229,0.021765,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_095300,2026-08-05 09:53:00,S02,io_wait_spike,latency_ms,5,0.292006,0.314172,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_095400,2026-08-05 09:54:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.2853,0.312091,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095400,2026-08-05 09:54:00,S02,io_wait_spike,io_wait,2,0.2853,0.312091,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095400,2026-08-05 09:54:00,S02,io_wait_spike,tenant_cpu_wait_ms,3,0.031803,0.03479,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_095400,2026-08-05 09:54:00,S02,io_wait_spike,memory_usage,4,0.026452,0.028936,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_095400,2026-08-05 09:54:00,S02,io_wait_spike,latency_ms,5,0.2853,0.312091,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_095500,2026-08-05 09:55:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.295029,0.315016,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095500,2026-08-05 09:55:00,S02,io_wait_spike,io_wait,2,0.295029,0.315016,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095500,2026-08-05 09:55:00,S02,io_wait_spike,ob_plan_cache_hit_rate,3,0.034988,0.037358,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_095500,2026-08-05 09:55:00,S02,io_wait_spike,memory_usage,4,0.016476,0.017592,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_095500,2026-08-05 09:55:00,S02,io_wait_spike,latency_ms,5,0.295029,0.315016,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_095600,2026-08-05 09:56:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.295385,0.31723,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095600,2026-08-05 09:56:00,S02,io_wait_spike,io_wait,2,0.295385,0.31723,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095600,2026-08-05 09:56:00,S02,io_wait_spike,thread_queue_len,3,0.02251,0.024175,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_095600,2026-08-05 09:56:00,S02,io_wait_spike,latency_ms,4,0.295385,0.31723,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_095600,2026-08-05 09:56:00,S02,io_wait_spike,qps,5,0.022473,0.024135,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_095700,2026-08-05 09:57:00,S02,io_wait_spike,clog_sync_latency_ms,1,0.290146,0.311351,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_095700,2026-08-05 09:57:00,S02,io_wait_spike,io_wait,2,0.290146,0.311351,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_095700,2026-08-05 09:57:00,S02,io_wait_spike,memory_usage,3,0.030826,0.033079,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_095700,2026-08-05 09:57:00,S02,io_wait_spike,thread_queue_len,4,0.030629,0.032868,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_095700,2026-08-05 09:57:00,S02,io_wait_spike,latency_ms,5,0.290146,0.311351,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_102800,2026-08-05 10:28:00,S03,memory_pressure,memory_usage,1,0.28962,0.315035,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_102800,2026-08-05 10:28:00,S03,memory_pressure,ob_active_session_num,2,0.28962,0.315035,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_102800,2026-08-05 10:28:00,S03,memory_pressure,disk_usage,3,0.035514,0.038631,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_102800,2026-08-05 10:28:00,S03,memory_pressure,latency_ms,4,0.265928,0.289264,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_102800,2026-08-05 10:28:00,S03,memory_pressure,qps,5,0.038643,0.042034,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_102900,2026-08-05 10:29:00,S03,memory_pressure,memory_usage,1,0.293437,0.322192,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_102900,2026-08-05 10:29:00,S03,memory_pressure,ob_active_session_num,2,0.293437,0.322192,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_102900,2026-08-05 10:29:00,S03,memory_pressure,tenant_cpu_wait_ms,3,0.037066,0.040698,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_102900,2026-08-05 10:29:00,S03,memory_pressure,clog_sync_latency_ms,4,0.031203,0.034261,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_102900,2026-08-05 10:29:00,S03,memory_pressure,latency_ms,5,0.25561,0.280658,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_103000,2026-08-05 10:30:00,S03,memory_pressure,memory_usage,1,0.28997,0.315882,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_103000,2026-08-05 10:30:00,S03,memory_pressure,ob_active_session_num,2,0.28997,0.315882,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_103000,2026-08-05 10:30:00,S03,memory_pressure,disk_usage,3,0.05207,0.056723,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_103000,2026-08-05 10:30:00,S03,memory_pressure,thread_queue_len,4,0.026838,0.029236,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_103000,2026-08-05 10:30:00,S03,memory_pressure,latency_ms,5,0.25912,0.282276,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_103100,2026-08-05 10:31:00,S03,memory_pressure,memory_usage,1,0.300193,0.313027,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_103100,2026-08-05 10:31:00,S03,memory_pressure,ob_active_session_num,2,0.300193,0.313027,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_103100,2026-08-05 10:31:00,S03,memory_pressure,clog_sync_latency_ms,3,0.04356,0.045422,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_103100,2026-08-05 10:31:00,S03,memory_pressure,cpu_usage,4,0.01486,0.015495,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_103100,2026-08-05 10:31:00,S03,memory_pressure,latency_ms,5,0.300193,0.313027,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_103200,2026-08-05 10:32:00,S03,memory_pressure,memory_usage,1,0.281789,0.3026,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_103200,2026-08-05 10:32:00,S03,memory_pressure,ob_active_session_num,2,0.281789,0.3026,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_103200,2026-08-05 10:32:00,S03,memory_pressure,disk_usage,3,0.058001,0.062285,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_103200,2026-08-05 10:32:00,S03,memory_pressure,ob_plan_cache_hit_rate,4,0.027858,0.029915,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_103200,2026-08-05 10:32:00,S03,memory_pressure,latency_ms,5,0.281789,0.3026,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_103300,2026-08-05 10:33:00,S03,memory_pressure,memory_usage,1,0.307204,0.31918,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_103300,2026-08-05 10:33:00,S03,memory_pressure,ob_active_session_num,2,0.307204,0.31918,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_103300,2026-08-05 10:33:00,S03,memory_pressure,ob_plan_cache_hit_rate,3,0.011906,0.01237,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_103300,2026-08-05 10:33:00,S03,memory_pressure,latency_ms,4,0.307204,0.31918,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_103300,2026-08-05 10:33:00,S03,memory_pressure,qps,5,0.028962,0.030091,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110400,2026-08-05 11:04:00,S04,network_partition,network_rtt_ms,1,0.313081,0.339675,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110400,2026-08-05 11:04:00,S04,network_partition,tenant_cpu_wait_ms,2,0.044873,0.048685,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_110400,2026-08-05 11:04:00,S04,network_partition,memory_usage,3,0.035689,0.038721,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_110400,2026-08-05 11:04:00,S04,network_partition,latency_ms,4,0.313081,0.339675,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110400,2026-08-05 11:04:00,S04,network_partition,qps,5,0.214984,0.233245,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110500,2026-08-05 11:05:00,S04,network_partition,network_rtt_ms,1,0.299733,0.333357,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110500,2026-08-05 11:05:00,S04,network_partition,memory_usage,2,0.03222,0.035834,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_110500,2026-08-05 11:05:00,S04,network_partition,cpu_usage,3,0.032136,0.035741,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_110500,2026-08-05 11:05:00,S04,network_partition,latency_ms,4,0.299733,0.333357,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110500,2026-08-05 11:05:00,S04,network_partition,qps,5,0.235313,0.26171,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110600,2026-08-05 11:06:00,S04,network_partition,network_rtt_ms,1,0.291286,0.320514,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110600,2026-08-05 11:06:00,S04,network_partition,clog_sync_latency_ms,2,0.024361,0.026805,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_110600,2026-08-05 11:06:00,S04,network_partition,cpu_usage,3,0.023367,0.025712,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_110600,2026-08-05 11:06:00,S04,network_partition,latency_ms,4,0.291286,0.320514,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110600,2026-08-05 11:06:00,S04,network_partition,qps,5,0.27851,0.306456,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110700,2026-08-05 11:07:00,S04,network_partition,network_rtt_ms,1,0.277271,0.312122,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110700,2026-08-05 11:07:00,S04,network_partition,tenant_cpu_wait_ms,2,0.039631,0.044612,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_110700,2026-08-05 11:07:00,S04,network_partition,memory_usage,3,0.035349,0.039792,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_110700,2026-08-05 11:07:00,S04,network_partition,latency_ms,4,0.277271,0.312122,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110700,2026-08-05 11:07:00,S04,network_partition,qps,5,0.25882,0.291352,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110800,2026-08-05 11:08:00,S04,network_partition,network_rtt_ms,1,0.28728,0.312694,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110800,2026-08-05 11:08:00,S04,network_partition,ob_active_session_num,2,0.033788,0.036777,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_110800,2026-08-05 11:08:00,S04,network_partition,memory_usage,3,0.023099,0.025142,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_110800,2026-08-05 11:08:00,S04,network_partition,latency_ms,4,0.28728,0.312694,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110800,2026-08-05 11:08:00,S04,network_partition,qps,5,0.28728,0.312694,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_110900,2026-08-05 11:09:00,S04,network_partition,network_rtt_ms,1,0.28376,0.309613,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_110900,2026-08-05 11:09:00,S04,network_partition,ob_active_session_num,2,0.040076,0.043727,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_110900,2026-08-05 11:09:00,S04,network_partition,memory_usage,3,0.025142,0.027433,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_110900,2026-08-05 11:09:00,S04,network_partition,latency_ms,4,0.28376,0.309613,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_110900,2026-08-05 11:09:00,S04,network_partition,qps,5,0.28376,0.309613,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_114000,2026-08-05 11:40:00,S05,plan_cache_miss,cpu_usage,1,0.242541,0.283289,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114000,2026-08-05 11:40:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.226706,0.264794,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114000,2026-08-05 11:40:00,S05,plan_cache_miss,memory_usage,3,0.050845,0.059387,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_114000,2026-08-05 11:40:00,S05,plan_cache_miss,clog_sync_latency_ms,4,0.040914,0.047788,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_114000,2026-08-05 11:40:00,S05,plan_cache_miss,latency_ms,5,0.295155,0.344742,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_114100,2026-08-05 11:41:00,S05,plan_cache_miss,cpu_usage,1,0.305838,0.335755,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114100,2026-08-05 11:41:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.228765,0.251143,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114100,2026-08-05 11:41:00,S05,plan_cache_miss,tenant_cpu_wait_ms,3,0.033431,0.036701,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_114100,2026-08-05 11:41:00,S05,plan_cache_miss,disk_usage,4,0.02666,0.029268,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_114100,2026-08-05 11:41:00,S05,plan_cache_miss,latency_ms,5,0.316203,0.347134,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_114200,2026-08-05 11:42:00,S05,plan_cache_miss,cpu_usage,1,0.307478,0.33867,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114200,2026-08-05 11:42:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.245328,0.270215,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114200,2026-08-05 11:42:00,S05,plan_cache_miss,thread_queue_len,3,0.026706,0.029415,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_114200,2026-08-05 11:42:00,S05,plan_cache_miss,latency_ms,4,0.307478,0.33867,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_114200,2026-08-05 11:42:00,S05,plan_cache_miss,qps,5,0.020909,0.02303,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_114300,2026-08-05 11:43:00,S05,plan_cache_miss,cpu_usage,1,0.291796,0.317568,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114300,2026-08-05 11:43:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.264819,0.288209,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114300,2026-08-05 11:43:00,S05,plan_cache_miss,thread_queue_len,3,0.041673,0.045354,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_114300,2026-08-05 11:43:00,S05,plan_cache_miss,network_rtt_ms,4,0.028761,0.031301,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_114300,2026-08-05 11:43:00,S05,plan_cache_miss,latency_ms,5,0.291796,0.317568,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_114400,2026-08-05 11:44:00,S05,plan_cache_miss,cpu_usage,1,0.271764,0.292782,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114400,2026-08-05 11:44:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.271764,0.292782,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114400,2026-08-05 11:44:00,S05,plan_cache_miss,tenant_cpu_wait_ms,3,0.068366,0.073653,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_114400,2026-08-05 11:44:00,S05,plan_cache_miss,memory_usage,4,0.044556,0.048002,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_114400,2026-08-05 11:44:00,S05,plan_cache_miss,latency_ms,5,0.271764,0.292782,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_114500,2026-08-05 11:45:00,S05,plan_cache_miss,cpu_usage,1,0.270664,0.305049,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_114500,2026-08-05 11:45:00,S05,plan_cache_miss,ob_plan_cache_hit_rate,2,0.270664,0.305049,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_114500,2026-08-05 11:45:00,S05,plan_cache_miss,network_rtt_ms,3,0.041119,0.046343,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_114500,2026-08-05 11:45:00,S05,plan_cache_miss,disk_usage,4,0.034168,0.038509,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_114500,2026-08-05 11:45:00,S05,plan_cache_miss,latency_ms,5,0.270664,0.305049,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_121600,2026-08-05 12:16:00,S06,active_session_surge,ob_active_session_num,1,0.297906,0.320697,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_121600,2026-08-05 12:16:00,S06,active_session_surge,thread_queue_len,2,0.297906,0.320697,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_121600,2026-08-05 12:16:00,S06,active_session_surge,io_wait,3,0.018133,0.01952,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_121600,2026-08-05 12:16:00,S06,active_session_surge,tenant_cpu_wait_ms,4,0.017081,0.018388,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_121600,2026-08-05 12:16:00,S06,active_session_surge,latency_ms,5,0.297906,0.320697,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_121700,2026-08-05 12:17:00,S06,active_session_surge,ob_active_session_num,1,0.269117,0.302736,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_121700,2026-08-05 12:17:00,S06,active_session_surge,thread_queue_len,2,0.269117,0.302736,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_121700,2026-08-05 12:17:00,S06,active_session_surge,network_rtt_ms,3,0.042676,0.048007,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_121700,2026-08-05 12:17:00,S06,active_session_surge,cpu_usage,4,0.038922,0.043784,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_121700,2026-08-05 12:17:00,S06,active_session_surge,latency_ms,5,0.269117,0.302736,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_121800,2026-08-05 12:18:00,S06,active_session_surge,ob_active_session_num,1,0.276291,0.309841,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_121800,2026-08-05 12:18:00,S06,active_session_surge,thread_queue_len,2,0.276291,0.309841,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_121800,2026-08-05 12:18:00,S06,active_session_surge,clog_sync_latency_ms,3,0.031961,0.035842,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_121800,2026-08-05 12:18:00,S06,active_session_surge,tenant_cpu_wait_ms,4,0.030886,0.034636,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_121800,2026-08-05 12:18:00,S06,active_session_surge,latency_ms,5,0.276291,0.309841,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_121900,2026-08-05 12:19:00,S06,active_session_surge,ob_active_session_num,1,0.278711,0.30611,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_121900,2026-08-05 12:19:00,S06,active_session_surge,thread_queue_len,2,0.278711,0.30611,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_121900,2026-08-05 12:19:00,S06,active_session_surge,memory_usage,3,0.040636,0.044631,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_121900,2026-08-05 12:19:00,S06,active_session_surge,io_wait,4,0.033725,0.03704,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_121900,2026-08-05 12:19:00,S06,active_session_surge,latency_ms,5,0.278711,0.30611,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_122000,2026-08-05 12:20:00,S06,active_session_surge,ob_active_session_num,1,0.273056,0.305127,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_122000,2026-08-05 12:20:00,S06,active_session_surge,thread_queue_len,2,0.273056,0.305127,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_122000,2026-08-05 12:20:00,S06,active_session_surge,cpu_usage,3,0.032818,0.036673,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_122000,2026-08-05 12:20:00,S06,active_session_surge,latency_ms,4,0.273056,0.305127,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_122000,2026-08-05 12:20:00,S06,active_session_surge,qps,5,0.042907,0.047947,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_122100,2026-08-05 12:21:00,S06,active_session_surge,ob_active_session_num,1,0.28624,0.309406,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_122100,2026-08-05 12:21:00,S06,active_session_surge,thread_queue_len,2,0.28624,0.309406,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_122100,2026-08-05 12:21:00,S06,active_session_surge,io_wait,3,0.023207,0.025085,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_122100,2026-08-05 12:21:00,S06,active_session_surge,latency_ms,4,0.28624,0.309406,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_122100,2026-08-05 12:21:00,S06,active_session_surge,qps,5,0.0432,0.046696,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_125200,2026-08-05 12:52:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.295521,0.311005,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125200,2026-08-05 12:52:00,S07,disk_usage_high,io_wait,2,0.295521,0.311005,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125200,2026-08-05 12:52:00,S07,disk_usage_high,disk_usage,3,0.291991,0.30729,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125200,2026-08-05 12:52:00,S07,disk_usage_high,memory_usage,4,0.052825,0.055593,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_125200,2026-08-05 12:52:00,S07,disk_usage_high,thread_queue_len,5,0.014354,0.015106,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_125300,2026-08-05 12:53:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.287983,0.314007,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125300,2026-08-05 12:53:00,S07,disk_usage_high,io_wait,2,0.287983,0.314007,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125300,2026-08-05 12:53:00,S07,disk_usage_high,disk_usage,3,0.27491,0.299753,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125300,2026-08-05 12:53:00,S07,disk_usage_high,tenant_cpu_wait_ms,4,0.036798,0.040123,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_125300,2026-08-05 12:53:00,S07,disk_usage_high,network_rtt_ms,5,0.029449,0.03211,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_125400,2026-08-05 12:54:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.289269,0.312949,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125400,2026-08-05 12:54:00,S07,disk_usage_high,disk_usage,2,0.289269,0.312949,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125400,2026-08-05 12:54:00,S07,disk_usage_high,io_wait,3,0.289269,0.312949,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125400,2026-08-05 12:54:00,S07,disk_usage_high,network_rtt_ms,4,0.032691,0.035367,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_125400,2026-08-05 12:54:00,S07,disk_usage_high,ob_active_session_num,5,0.023836,0.025787,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_125500,2026-08-05 12:55:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.282813,0.312126,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125500,2026-08-05 12:55:00,S07,disk_usage_high,disk_usage,2,0.282813,0.312126,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125500,2026-08-05 12:55:00,S07,disk_usage_high,io_wait,3,0.282813,0.312126,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125500,2026-08-05 12:55:00,S07,disk_usage_high,thread_queue_len,4,0.029473,0.032528,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_125500,2026-08-05 12:55:00,S07,disk_usage_high,ob_active_session_num,5,0.028173,0.031093,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_125600,2026-08-05 12:56:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.286905,0.312742,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125600,2026-08-05 12:56:00,S07,disk_usage_high,disk_usage,2,0.286905,0.312742,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125600,2026-08-05 12:56:00,S07,disk_usage_high,io_wait,3,0.286905,0.312742,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125600,2026-08-05 12:56:00,S07,disk_usage_high,tenant_cpu_wait_ms,4,0.03074,0.033508,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_125600,2026-08-05 12:56:00,S07,disk_usage_high,latency_ms,5,0.025931,0.028266,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_125700,2026-08-05 12:57:00,S07,disk_usage_high,clog_sync_latency_ms,1,0.297473,0.317752,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_125700,2026-08-05 12:57:00,S07,disk_usage_high,disk_usage,2,0.297473,0.317752,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_125700,2026-08-05 12:57:00,S07,disk_usage_high,io_wait,3,0.297473,0.317752,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_125700,2026-08-05 12:57:00,S07,disk_usage_high,ob_plan_cache_hit_rate,4,0.019061,0.02036,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_125700,2026-08-05 12:57:00,S07,disk_usage_high,qps,5,0.0247,0.026384,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_132800,2026-08-05 13:28:00,S08,qps_drop,ob_active_session_num,1,0.318684,0.339851,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_132800,2026-08-05 13:28:00,S08,qps_drop,cpu_usage,2,0.185502,0.197823,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_132800,2026-08-05 13:28:00,S08,qps_drop,io_wait,3,0.035028,0.037355,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_132800,2026-08-05 13:28:00,S08,qps_drop,clog_sync_latency_ms,4,0.027762,0.029606,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_132800,2026-08-05 13:28:00,S08,qps_drop,qps,5,0.370741,0.395366,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_132900,2026-08-05 13:29:00,S08,qps_drop,ob_active_session_num,1,0.334745,0.356522,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_132900,2026-08-05 13:29:00,S08,qps_drop,cpu_usage,2,0.22521,0.239861,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_132900,2026-08-05 13:29:00,S08,qps_drop,ob_plan_cache_hit_rate,3,0.021962,0.023391,ob_plan_cache_hit_rate -> latency_ms,sql_plan_cache,检查计划缓存命中率和 SQL plan 抖动。
+a3_20260805_132900,2026-08-05 13:29:00,S08,qps_drop,tenant_cpu_wait_ms,4,0.018918,0.020149,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_132900,2026-08-05 13:29:00,S08,qps_drop,qps,5,0.338083,0.360077,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_133000,2026-08-05 13:30:00,S08,qps_drop,ob_active_session_num,1,0.299979,0.334935,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_133000,2026-08-05 13:30:00,S08,qps_drop,cpu_usage,2,0.201303,0.22476,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_133000,2026-08-05 13:30:00,S08,qps_drop,tenant_cpu_wait_ms,3,0.044843,0.050068,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_133000,2026-08-05 13:30:00,S08,qps_drop,thread_queue_len,4,0.035123,0.039216,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_133000,2026-08-05 13:30:00,S08,qps_drop,qps,5,0.314386,0.351021,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_133100,2026-08-05 13:31:00,S08,qps_drop,ob_active_session_num,1,0.315051,0.349517,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_133100,2026-08-05 13:31:00,S08,qps_drop,cpu_usage,2,0.191523,0.212475,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_133100,2026-08-05 13:31:00,S08,qps_drop,tenant_cpu_wait_ms,3,0.053839,0.059729,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_133100,2026-08-05 13:31:00,S08,qps_drop,clog_sync_latency_ms,4,0.025925,0.028761,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_133100,2026-08-05 13:31:00,S08,qps_drop,qps,5,0.315051,0.349517,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_133200,2026-08-05 13:32:00,S08,qps_drop,ob_active_session_num,1,0.328226,0.341318,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_133200,2026-08-05 13:32:00,S08,qps_drop,cpu_usage,2,0.248628,0.258545,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_133200,2026-08-05 13:32:00,S08,qps_drop,disk_usage,3,0.036293,0.037741,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_133200,2026-08-05 13:32:00,S08,qps_drop,network_rtt_ms,4,0.02027,0.021079,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_133200,2026-08-05 13:32:00,S08,qps_drop,qps,5,0.328226,0.341318,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_133300,2026-08-05 13:33:00,S08,qps_drop,ob_active_session_num,1,0.300443,0.325276,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_133300,2026-08-05 13:33:00,S08,qps_drop,cpu_usage,2,0.238765,0.2585,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_133300,2026-08-05 13:33:00,S08,qps_drop,memory_usage,3,0.060922,0.065957,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_133300,2026-08-05 13:33:00,S08,qps_drop,io_wait,4,0.023084,0.024992,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_133300,2026-08-05 13:33:00,S08,qps_drop,qps,5,0.300443,0.325276,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_140400,2026-08-05 14:04:00,S09,metric_missing,memory_usage,1,0.465088,0.531921,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140400,2026-08-05 14:04:00,S09,metric_missing,io_wait,2,0.151828,0.173646,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140400,2026-08-05 14:04:00,S09,metric_missing,network_rtt_ms,3,0.151828,0.173646,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140400,2026-08-05 14:04:00,S09,metric_missing,ob_active_session_num,4,0.054418,0.062238,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_140400,2026-08-05 14:04:00,S09,metric_missing,thread_queue_len,5,0.051193,0.058549,thread_queue_len -> latency_ms,thread_scheduling,检查线程队列积压和调度瓶颈。
+a3_20260805_140500,2026-08-05 14:05:00,S09,metric_missing,memory_usage,1,0.418895,0.510115,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140500,2026-08-05 14:05:00,S09,metric_missing,io_wait,2,0.131708,0.160389,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140500,2026-08-05 14:05:00,S09,metric_missing,network_rtt_ms,3,0.131708,0.160389,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140500,2026-08-05 14:05:00,S09,metric_missing,cpu_usage,4,0.089837,0.1094,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_140500,2026-08-05 14:05:00,S09,metric_missing,latency_ms,5,0.04903,0.059707,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_140600,2026-08-05 14:06:00,S09,metric_missing,memory_usage,1,0.487854,0.549706,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140600,2026-08-05 14:06:00,S09,metric_missing,io_wait,2,0.148986,0.167875,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140600,2026-08-05 14:06:00,S09,metric_missing,network_rtt_ms,3,0.148986,0.167875,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140600,2026-08-05 14:06:00,S09,metric_missing,disk_usage,4,0.055021,0.061997,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_140600,2026-08-05 14:06:00,S09,metric_missing,clog_sync_latency_ms,5,0.046635,0.052548,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_140700,2026-08-05 14:07:00,S09,metric_missing,memory_usage,1,0.490033,0.573572,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140700,2026-08-05 14:07:00,S09,metric_missing,io_wait,2,0.127409,0.149129,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140700,2026-08-05 14:07:00,S09,metric_missing,network_rtt_ms,3,0.127409,0.149129,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140700,2026-08-05 14:07:00,S09,metric_missing,ob_active_session_num,4,0.060654,0.070994,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_140700,2026-08-05 14:07:00,S09,metric_missing,qps,5,0.048848,0.057175,qps -> latency_ms,throughput,检查上游流量、连接池和吞吐下降原因。
+a3_20260805_140800,2026-08-05 14:08:00,S09,metric_missing,memory_usage,1,0.522994,0.592894,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140800,2026-08-05 14:08:00,S09,metric_missing,io_wait,2,0.135978,0.154152,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140800,2026-08-05 14:08:00,S09,metric_missing,network_rtt_ms,3,0.135978,0.154152,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140800,2026-08-05 14:08:00,S09,metric_missing,cpu_usage,4,0.045894,0.052028,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_140800,2026-08-05 14:08:00,S09,metric_missing,clog_sync_latency_ms,5,0.04126,0.046775,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_140900,2026-08-05 14:09:00,S09,metric_missing,memory_usage,1,0.455465,0.544781,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_140900,2026-08-05 14:09:00,S09,metric_missing,io_wait,2,0.118421,0.141643,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_140900,2026-08-05 14:09:00,S09,metric_missing,network_rtt_ms,3,0.118421,0.141643,network_rtt_ms -> latency_ms,network,检查节点间网络连通性、RTT 和丢包。
+a3_20260805_140900,2026-08-05 14:09:00,S09,metric_missing,tenant_cpu_wait_ms,4,0.086657,0.10365,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_140900,2026-08-05 14:09:00,S09,metric_missing,ob_active_session_num,5,0.057088,0.068283,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144000,2026-08-05 14:40:00,S10,mixed_high_load,cpu_usage,1,0.224381,0.233738,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144000,2026-08-05 14:40:00,S10,mixed_high_load,io_wait,2,0.224381,0.233738,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144000,2026-08-05 14:40:00,S10,mixed_high_load,ob_active_session_num,3,0.224381,0.233738,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144000,2026-08-05 14:40:00,S10,mixed_high_load,disk_usage,4,0.062444,0.065048,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_144000,2026-08-05 14:40:00,S10,mixed_high_load,latency_ms,5,0.224381,0.233738,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_144100,2026-08-05 14:41:00,S10,mixed_high_load,cpu_usage,1,0.219952,0.241937,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144100,2026-08-05 14:41:00,S10,mixed_high_load,io_wait,2,0.219952,0.241937,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144100,2026-08-05 14:41:00,S10,mixed_high_load,ob_active_session_num,3,0.219952,0.241937,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144100,2026-08-05 14:41:00,S10,mixed_high_load,disk_usage,4,0.029321,0.032252,disk_usage -> io_wait -> latency_ms,disk_capacity,检查磁盘水位和日志盘限流风险。
+a3_20260805_144100,2026-08-05 14:41:00,S10,mixed_high_load,latency_ms,5,0.219952,0.241937,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_144200,2026-08-05 14:42:00,S10,mixed_high_load,cpu_usage,1,0.21756,0.238895,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144200,2026-08-05 14:42:00,S10,mixed_high_load,io_wait,2,0.21756,0.238895,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144200,2026-08-05 14:42:00,S10,mixed_high_load,ob_active_session_num,3,0.21756,0.238895,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144200,2026-08-05 14:42:00,S10,mixed_high_load,tenant_cpu_wait_ms,4,0.040454,0.044421,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_144200,2026-08-05 14:42:00,S10,mixed_high_load,latency_ms,5,0.21756,0.238895,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_144300,2026-08-05 14:43:00,S10,mixed_high_load,cpu_usage,1,0.222559,0.240773,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144300,2026-08-05 14:43:00,S10,mixed_high_load,io_wait,2,0.222559,0.240773,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144300,2026-08-05 14:43:00,S10,mixed_high_load,ob_active_session_num,3,0.222559,0.240773,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144300,2026-08-05 14:43:00,S10,mixed_high_load,clog_sync_latency_ms,4,0.034116,0.036908,clog_sync_latency_ms -> latency_ms,commit_log,检查提交日志同步耗时与日志盘性能。
+a3_20260805_144300,2026-08-05 14:43:00,S10,mixed_high_load,latency_ms,5,0.222559,0.240773,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_144400,2026-08-05 14:44:00,S10,mixed_high_load,cpu_usage,1,0.222001,0.241742,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144400,2026-08-05 14:44:00,S10,mixed_high_load,io_wait,2,0.222001,0.241742,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144400,2026-08-05 14:44:00,S10,mixed_high_load,ob_active_session_num,3,0.222001,0.241742,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144400,2026-08-05 14:44:00,S10,mixed_high_load,memory_usage,4,0.030335,0.033032,memory_usage -> latency_ms,memory,检查租户内存水位、缓存和活跃会话。
+a3_20260805_144400,2026-08-05 14:44:00,S10,mixed_high_load,latency_ms,5,0.222001,0.241742,latency_ms,sql_execution,人工复核该指标。
+a3_20260805_144500,2026-08-05 14:45:00,S10,mixed_high_load,cpu_usage,1,0.225267,0.243044,cpu_usage -> latency_ms,cpu_scheduling,检查 CPU 配额、线程池排队和高消耗 SQL。
+a3_20260805_144500,2026-08-05 14:45:00,S10,mixed_high_load,io_wait,2,0.225267,0.243044,io_wait -> latency_ms,disk_io,检查日志盘与数据盘 IO wait，避免扩大写入压力。
+a3_20260805_144500,2026-08-05 14:45:00,S10,mixed_high_load,ob_active_session_num,3,0.225267,0.243044,ob_active_session_num -> latency_ms,concurrency,检查并发连接、长事务和排队。
+a3_20260805_144500,2026-08-05 14:45:00,S10,mixed_high_load,tenant_cpu_wait_ms,4,0.025787,0.027822,tenant_cpu_wait_ms -> latency_ms,tenant_cpu_quota,检查租户 CPU 等待和资源隔离配置。
+a3_20260805_144500,2026-08-05 14:45:00,S10,mixed_high_load,latency_ms,5,0.225267,0.243044,latency_ms,sql_execution,人工复核该指标。

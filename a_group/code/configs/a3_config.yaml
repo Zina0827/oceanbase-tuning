@@ -1,0 +1,5 @@
+root_cause:
+  top_k: 10
+  anomaly_window_minutes: 5
+  baseline_window_minutes: 30
+  score_method: deviation_correlation

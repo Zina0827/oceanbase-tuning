@@ -67,10 +67,12 @@ def normalize_int(value: str) -> str:
     raise ValueError(f"unsafe non-integer value: {value}")
 
 
-def load_csv_trials(limit: int) -> list[dict[str, Any]]:
+def load_csv_trials(limit: int, trial_id: str | None = None) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     with TRIAL_PLAN.open(newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
+            if trial_id and row.get("trial_id") != trial_id:
+                continue
             if row.get("status") == "planned":
                 rows.append(row)
             if len(rows) >= limit:
@@ -78,19 +80,22 @@ def load_csv_trials(limit: int) -> list[dict[str, Any]]:
     return rows
 
 
-def load_db_trials(limit: int) -> list[dict[str, Any]]:
+def load_db_trials(limit: int, trial_id: str | None = None) -> list[dict[str, Any]]:
     with connect(INTEGRATION_DB) as conn, conn.cursor() as cur:
+        extra_filter = "AND trial_id=%s" if trial_id else ""
+        params: tuple[Any, ...] = (trial_id, limit) if trial_id else (limit,)
         cur.execute(
-            """
+            f"""
             SELECT *
             FROM ob_tuning_trial_plan
             WHERE status='planned'
               AND risk_level='LOW'
               AND requires_approval=0
+              {extra_filter}
             ORDER BY trial_id
             LIMIT %s
             """,
-            (limit,),
+            params,
         )
         return list(cur.fetchall())
 
@@ -225,6 +230,8 @@ def append_feedback(row: dict[str, Any]) -> None:
         "reward",
         "status",
         "rollback_status",
+        "rollback_verified",
+        "rollback_verified_value",
         "started_at",
         "ended_at",
         "source",
@@ -280,6 +287,9 @@ def execute_trial(conn: pymysql.connections.Connection, trial: dict[str, Any], s
             rollback_status = "success"
         except Exception as exc:
             rollback_status = f"failed:{type(exc).__name__}"
+    verified = get_parameter(conn, parameter)
+    rollback_verified_value = str(verified.get("value", ""))
+    rollback_verified = rollback_status == "success" and rollback_verified_value == old_value
 
     before = average_metrics(before_samples)
     after = average_metrics(after_samples)
@@ -304,6 +314,8 @@ def execute_trial(conn: pymysql.connections.Connection, trial: dict[str, Any], s
         "reward": compute_reward(before, after),
         "status": status,
         "rollback_status": rollback_status,
+        "rollback_verified": rollback_verified,
+        "rollback_verified_value": rollback_verified_value,
         "started_at": started_at,
         "ended_at": now(),
         "source": "local_oceanbase_closed_loop_v1",
@@ -314,12 +326,13 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", choices=["csv", "db"], default="db")
     parser.add_argument("--limit", type=int, default=4)
+    parser.add_argument("--trial-id")
     parser.add_argument("--seconds", type=int, default=10)
     parser.add_argument("--repeats", type=int, default=2)
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
-    trials = load_db_trials(args.limit) if args.source == "db" else load_csv_trials(args.limit)
+    trials = load_db_trials(args.limit, args.trial_id) if args.source == "db" else load_csv_trials(args.limit, args.trial_id)
     print(f"loaded_trials={len(trials)} source={args.source} dry_run={args.dry_run}")
     if args.dry_run:
         for trial in trials:
@@ -338,6 +351,8 @@ def main() -> int:
                 row = execute_trial(conn, trial, args.seconds, args.repeats)
                 append_feedback(row)
                 update_trial_status(trial_id, str(row["status"]))
+                if row["rollback_status"] != "success" or not row["rollback_verified"]:
+                    raise RuntimeError(f"rollback verification failed for {trial_id}")
                 print(f"{trial_id} status={row['status']} reward={row['reward']} rollback={row['rollback_status']}")
             except Exception as exc:
                 update_trial_status(trial_id, f"skipped:{type(exc).__name__}")

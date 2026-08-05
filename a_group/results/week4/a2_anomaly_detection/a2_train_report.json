@@ -1,0 +1,8 @@
+{
+  "model": "TransformerAutoEncoder baseline",
+  "input_csv": "data/processed/normal_features_tpcc_10w_sample.csv",
+  "feature_count": 7,
+  "window_size": 16,
+  "epochs": 5,
+  "final_train_loss": 0.04768073558807373
+}

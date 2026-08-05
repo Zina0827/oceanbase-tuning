@@ -1,0 +1,47 @@
+{
+  "algorithm": "conservative_offline_fitted_reward_policy_v2",
+  "feature_names": [
+    "bias",
+    "workload_oltp",
+    "workload_olap",
+    "workload_mixed",
+    "old_norm",
+    "new_norm",
+    "delta_norm",
+    "importance_score",
+    "before_throughput_norm",
+    "before_p95_norm",
+    "is_limit_threshold",
+    "is_utilization_threshold",
+    "is_throttling_percentage"
+  ],
+  "weights": [
+    -0.0002775212627684941,
+    0.006493796583079912,
+    0.013812420629412847,
+    -0.02058373847526126,
+    -0.00013876063138424576,
+    -0.012843970116293804,
+    -0.012705209484909542,
+    -0.0005867780993877432,
+    -0.01858150003364187,
+    0.010060512878807906,
+    0.0060324718596108115,
+    -0.00935323949108814,
+    0.003043246368708814
+  ],
+  "ridge": 1.0,
+  "train_samples": 15,
+  "train_mse": 0.00037217,
+  "residual_std": 0.01929179,
+  "trained_at": "2026-08-05T17:36:37",
+  "offline_samples": 6,
+  "real_samples": 9,
+  "policy": {
+    "type": "uncertainty_penalized_conservative_policy",
+    "score": "predicted_reward - beta * uncertainty - distance/noise/no-real penalties",
+    "beta": 1.25,
+    "min_conservative_score": -0.04,
+    "offline_samples_are_prior_only": true
+  }
+}

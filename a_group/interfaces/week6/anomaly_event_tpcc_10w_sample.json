@@ -1,0 +1,45 @@
+{
+  "anomaly_id": "a_group_20260710_021500",
+  "timestamp": "2026-07-10 02:15:00",
+  "workload_type": "oltp",
+  "anomaly_type": "high_latency",
+  "severity": "critical",
+  "anomaly_score": 0.090264,
+  "root_cause_metrics": [
+    {
+      "metric": "cpu_usage",
+      "rank": 1,
+      "root_cause_score": 5.755399,
+      "confidence": 0.34327,
+      "affected_scope": "cpu_scheduling",
+      "suggested_direction": "decrease_pressure"
+    },
+    {
+      "metric": "latency_ms",
+      "rank": 2,
+      "root_cause_score": 5.570237,
+      "confidence": 0.332227,
+      "affected_scope": "sql_execution",
+      "suggested_direction": "decrease_latency"
+    },
+    {
+      "metric": "ob_active_session_num",
+      "rank": 3,
+      "root_cause_score": 5.440736,
+      "confidence": 0.324503,
+      "affected_scope": "concurrency",
+      "suggested_direction": "decrease_session_pressure"
+    }
+  ],
+  "affected_scope": [
+    "concurrency",
+    "cpu_scheduling",
+    "sql_execution"
+  ],
+  "suggested_direction": "trigger_b1_b2_safe_tuning",
+  "status": "ready_for_b1_b2",
+  "producer": "A3_root_cause_baseline",
+  "consumer": "B1_B2_anomaly_robust_tuning",
+  "data_status": "interface_validation_sample",
+  "notes": "Generated from A group Week4 simulated sample; not final 24h real monitoring data."
+}

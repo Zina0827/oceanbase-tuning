@@ -1,0 +1,126 @@
+{
+  "anomaly_id": "a_group_20260805_092100",
+  "timestamp": "2026-08-05 09:21:00",
+  "workload_type": "oltp",
+  "anomaly_type": "cpu_saturation",
+  "severity": "high",
+  "anomaly_score": 0.958363,
+  "root_cause_paths": [
+    {
+      "anomaly_id": "a3_20260805_092100",
+      "timestamp": "2026-08-05 09:21:00",
+      "scenario_id": "S01",
+      "anomaly_type": "cpu_saturation",
+      "metric_name": "cpu_usage",
+      "rank": 1,
+      "attention_weight": 0.217385,
+      "contribution": 0.241101,
+      "causal_path": "cpu_usage -> latency_ms",
+      "affected_scope": "cpu_scheduling",
+      "action_hint": "检查 CPU 配额、线程池排队和高消耗 SQL。"
+    },
+    {
+      "anomaly_id": "a3_20260805_092100",
+      "timestamp": "2026-08-05 09:21:00",
+      "scenario_id": "S01",
+      "anomaly_type": "cpu_saturation",
+      "metric_name": "tenant_cpu_wait_ms",
+      "rank": 2,
+      "attention_weight": 0.217385,
+      "contribution": 0.241101,
+      "causal_path": "tenant_cpu_wait_ms -> latency_ms",
+      "affected_scope": "tenant_cpu_quota",
+      "action_hint": "检查租户 CPU 等待和资源隔离配置。"
+    },
+    {
+      "anomaly_id": "a3_20260805_092100",
+      "timestamp": "2026-08-05 09:21:00",
+      "scenario_id": "S01",
+      "anomaly_type": "cpu_saturation",
+      "metric_name": "thread_queue_len",
+      "rank": 3,
+      "attention_weight": 0.217385,
+      "contribution": 0.241101,
+      "causal_path": "thread_queue_len -> latency_ms",
+      "affected_scope": "thread_scheduling",
+      "action_hint": "检查线程队列积压和调度瓶颈。"
+    },
+    {
+      "anomaly_id": "a3_20260805_092100",
+      "timestamp": "2026-08-05 09:21:00",
+      "scenario_id": "S01",
+      "anomaly_type": "cpu_saturation",
+      "metric_name": "latency_ms",
+      "rank": 4,
+      "attention_weight": 0.217385,
+      "contribution": 0.241101,
+      "causal_path": "latency_ms",
+      "affected_scope": "sql_execution",
+      "action_hint": "人工复核该指标。"
+    },
+    {
+      "anomaly_id": "a3_20260805_092100",
+      "timestamp": "2026-08-05 09:21:00",
+      "scenario_id": "S01",
+      "anomaly_type": "cpu_saturation",
+      "metric_name": "qps",
+      "rank": 5,
+      "attention_weight": 0.032095,
+      "contribution": 0.035596,
+      "causal_path": "qps -> latency_ms",
+      "affected_scope": "throughput",
+      "action_hint": "检查上游流量、连接池和吞吐下降原因。"
+    }
+  ],
+  "root_cause_metrics": [
+    {
+      "metric": "cpu_usage",
+      "rank": 1,
+      "contribution": 0.241101,
+      "causal_path": "cpu_usage -> latency_ms",
+      "affected_scope": "cpu_scheduling"
+    },
+    {
+      "metric": "tenant_cpu_wait_ms",
+      "rank": 2,
+      "contribution": 0.241101,
+      "causal_path": "tenant_cpu_wait_ms -> latency_ms",
+      "affected_scope": "tenant_cpu_quota"
+    },
+    {
+      "metric": "thread_queue_len",
+      "rank": 3,
+      "contribution": 0.241101,
+      "causal_path": "thread_queue_len -> latency_ms",
+      "affected_scope": "thread_scheduling"
+    },
+    {
+      "metric": "latency_ms",
+      "rank": 4,
+      "contribution": 0.241101,
+      "causal_path": "latency_ms",
+      "affected_scope": "sql_execution"
+    },
+    {
+      "metric": "qps",
+      "rank": 5,
+      "contribution": 0.035596,
+      "causal_path": "qps -> latency_ms",
+      "affected_scope": "throughput"
+    }
+  ],
+  "affected_scope": [
+    "cpu_scheduling",
+    "sql_execution",
+    "tenant_cpu_quota",
+    "thread_scheduling",
+    "throughput"
+  ],
+  "scope_classification": "cpu_and_thread_scheduling",
+  "suggested_direction": "trigger_b1_b2_safe_tuning",
+  "status": "ready_for_b1_b2",
+  "producer": "A3_causal_root_cause_v1",
+  "consumer": "B1_B2_anomaly_robust_tuning",
+  "data_status": "synthetic_scenario_suite_for_final_demo",
+  "notes": "Generated from reproducible Week6 scenario suite; not real production monitoring."
+}

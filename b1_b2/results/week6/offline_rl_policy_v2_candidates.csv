@@ -1,0 +1,3 @@
+rank,trial_id,workload_type,parameter_name,old_value,new_value,safe_min,safe_max,predicted_reward,uncertainty_penalty,conservative_score,selection_reason
+1,trial_022,OLAP,log_disk_throttling_percentage,60,68,48.0,72.0,-0.014698,0.020251,-0.034949,uncertainty=residual/sqrt(evidence) 0.012201; distance 0.005000; noise 0.000000; no_real 0.000000; real=2; offline=2
+2,trial_007,OLTP,log_disk_utilization_threshold,80,69,62.0,98.0,-0.018642,0.01969,-0.038332,uncertainty=residual/sqrt(evidence) 0.015752; distance 0.000000; noise 0.000000; no_real 0.000000; real=1; offline=2

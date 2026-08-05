@@ -1,0 +1,15 @@
+timezone: Asia/Shanghai
+sampling_interval: 60s
+preprocess:
+  fill_method: ffill
+  winsorize_quantile_low: 0.01
+  winsorize_quantile_high: 0.99
+  normalize_method: zscore
+required_metrics:
+  - cpu_usage
+  - memory_usage
+  - io_wait
+  - qps
+  - latency_ms
+  - ob_active_session_num
+  - ob_plan_cache_hit_rate

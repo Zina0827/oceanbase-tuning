@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Generate natural-language tuning advice for Week6 candidates.
 
-This is a local rule/template generator. It produces LLM-style advice without
-calling an external model, so the output is reproducible and safe to commit.
+The script can call a local open-source LLM through Ollama when available.
+If Ollama is not running, it falls back to a deterministic local template and
+records the fallback explicitly in the output.
 """
 
 from __future__ import annotations
 
 import csv
 import json
+import os
 from pathlib import Path
 from typing import Any
+from urllib import error, request
 
 import pandas as pd
 
@@ -23,6 +26,9 @@ WEEK6_DOCS = ROOT / "docs" / "week6"
 ADVICE_JSON = WEEK6_RESULTS / "tuning_advice_v1.json"
 ADVICE_MD = WEEK6_DOCS / "tuning_advice_report_v1.md"
 ROBUSTNESS_MD = WEEK6_DOCS / "anomaly_robust_tuning_design_v1.md"
+
+DEFAULT_OLLAMA_URL = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434")
+DEFAULT_OLLAMA_MODEL = os.getenv("OPEN_SOURCE_LLM_MODEL", "qwen2.5:0.5b")
 
 
 PARAM_KNOWLEDGE = {
@@ -85,7 +91,99 @@ def significance_hint(candidate: dict[str, str], noise: dict[str, dict[str, str]
     )
 
 
-def build_advice() -> list[dict[str, Any]]:
+def template_advice_text(item: dict[str, Any]) -> str:
+    return (
+        f"建议对 `{item['parameter_name']}` 采用小步试探策略：从 {item['current_value']} 调整到 "
+        f"{item['candidate_value']}。该候选来自多目标 BO 的 Pareto 集，目标是在吞吐、P95 延迟和"
+        "资源代价之间取得折中。执行前必须确认候选值处于安全边界内，并且只在 B4 受控验证流程中"
+        f"执行。风险上，{item['risk_notice']} {item['noise_floor_notice']} "
+        f"如果执行后收益没有超过噪声地板，应回滚到 {item['rollback_plan'].split('回滚到 ')[-1].split('，')[0]}，"
+        "并把结果写回 replay buffer 供下一轮模型更新。"
+    )
+
+
+def build_llm_prompt(item: dict[str, Any]) -> str:
+    payload = {
+        "task": "你是 OceanBase 数据库调优助手。请基于候选参数、安全边界、噪声地板和真实验证边界，生成一段中文调优建议。",
+        "requirements": [
+            "只输出一段 180 字以内的中文建议，不要输出标题、分隔线或 Markdown 小节",
+            "必须说明参数调整原因",
+            "必须说明预期效果",
+            "必须说明风险提示",
+            "必须说明回滚方案",
+            "不能把 BO 预测或 simulation 结果说成真实收益",
+            "如果收益小于噪声地板，要提醒继续重复验证或回滚",
+        ],
+        "candidate": item,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2)
+
+
+def call_ollama(prompt: str, model: str = DEFAULT_OLLAMA_MODEL, base_url: str = DEFAULT_OLLAMA_URL, timeout: int = 20) -> tuple[str | None, str]:
+    endpoint = base_url.rstrip("/") + "/api/generate"
+    body = json.dumps(
+        {
+            "model": model,
+            "prompt": prompt,
+            "stream": False,
+            "options": {"temperature": 0.1, "num_predict": 1000},
+        }
+    ).encode("utf-8")
+    req = request.Request(endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except error.URLError as exc:
+        return None, f"ollama_unavailable:{type(exc).__name__}"
+    except TimeoutError:
+        return None, "ollama_unavailable:timeout"
+    except Exception as exc:
+        return None, f"ollama_error:{type(exc).__name__}"
+    text = str(data.get("response", "")).strip()
+    if not text:
+        return None, "ollama_empty_response"
+    return text, "ollama_success"
+
+
+def apply_safety_postprocess(text: str, item: dict[str, Any]) -> tuple[str, bool]:
+    additions: list[str] = []
+    if "回滚" not in text:
+        additions.append(item["rollback_plan"])
+    if "噪声" not in text:
+        additions.append(item["noise_floor_notice"])
+    if "真实收益" not in text and "预测" not in text:
+        additions.append("该建议基于 BO 候选和当前验证数据生成，不能直接视为稳定真实收益。")
+    if not additions:
+        return text, False
+    return text.rstrip() + " " + " ".join(additions), True
+
+
+def enrich_with_open_source_llm(advice: list[dict[str, Any]], provider: str, model: str, base_url: str) -> list[dict[str, Any]]:
+    for item in advice:
+        prompt = build_llm_prompt(item)
+        item["llm_provider"] = provider
+        item["llm_model"] = model
+        item["llm_prompt"] = prompt
+        if provider == "ollama":
+            generated, status = call_ollama(prompt, model=model, base_url=base_url)
+        elif provider == "template":
+            generated, status = None, "template_forced"
+        else:
+            generated, status = None, f"unsupported_provider:{provider}"
+
+        if generated:
+            final_text, postprocessed = apply_safety_postprocess(generated, item)
+            item["natural_language_advice"] = final_text
+            item["advice_source"] = "open_source_llm_with_safety_postprocess" if postprocessed else "open_source_llm"
+            item["llm_provider_status"] = status
+        else:
+            item["natural_language_advice"] = template_advice_text(item)
+            item["advice_source"] = "local_template_fallback"
+            item["llm_provider_status"] = status
+    return advice
+
+
+def build_advice(provider: str = "ollama", model: str = DEFAULT_OLLAMA_MODEL, base_url: str = DEFAULT_OLLAMA_URL) -> list[dict[str, Any]]:
     candidates = read_csv(WEEK6_RESULTS / "pareto_candidates_v1.csv")
     boundaries = boundary_map()
     noise = noise_summary()
@@ -126,7 +224,7 @@ def build_advice() -> list[dict[str, Any]]:
                 "execution_advice": "建议由 B4 每次只执行 1 个参数变更，至少重复 3 次后再判断收益是否超过噪声地板。",
             }
         )
-    return advice
+    return enrich_with_open_source_llm(advice, provider=provider, model=model, base_url=base_url)
 
 
 def write_markdown(advice: list[dict[str, Any]]) -> None:
@@ -135,7 +233,7 @@ def write_markdown(advice: list[dict[str, Any]]) -> None:
         "",
         "## 说明",
         "",
-        "本文件由本地模板生成器根据 Pareto 候选、安全边界和噪声地板结果生成，不调用外部大模型。它模拟 LLM 风格的解释输出，便于最终汇报展示；预测值不等同于真实验证结果。",
+        "本文件优先通过本地开源大模型接口 Ollama 生成；若本机未启动 Ollama 或模型不可用，则自动回退到本地规则模板，并在每条建议中标注 `advice_source` 和 `llm_provider_status`。预测值不等同于真实验证结果。",
         "",
     ]
     for item in advice:
@@ -151,6 +249,11 @@ def write_markdown(advice: list[dict[str, Any]]) -> None:
                 f"- 噪声地板：{item['noise_floor_notice']}",
                 f"- 回滚方案：{item['rollback_plan']}",
                 f"- 执行建议：{item['execution_advice']}",
+                f"- 生成来源：{item['advice_source']}；provider={item['llm_provider']}；model={item['llm_model']}；status={item['llm_provider_status']}",
+                "",
+                "### 自然语言建议",
+                "",
+                item["natural_language_advice"],
                 "",
             ]
         )
@@ -196,13 +299,33 @@ def write_robustness_design() -> None:
 
 
 def main() -> int:
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--provider", choices=["ollama", "template"], default=os.getenv("TUNING_ADVICE_PROVIDER", "ollama"))
+    parser.add_argument("--model", default=DEFAULT_OLLAMA_MODEL)
+    parser.add_argument("--ollama-url", default=DEFAULT_OLLAMA_URL)
+    args = parser.parse_args()
+
     WEEK6_RESULTS.mkdir(parents=True, exist_ok=True)
     WEEK6_DOCS.mkdir(parents=True, exist_ok=True)
-    advice = build_advice()
+    advice = build_advice(provider=args.provider, model=args.model, base_url=args.ollama_url)
     ADVICE_JSON.write_text(json.dumps(advice, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_markdown(advice)
     write_robustness_design()
-    print(json.dumps({"advice_count": len(advice), "output": str(ADVICE_MD)}, ensure_ascii=False, indent=2))
+    print(
+        json.dumps(
+            {
+                "advice_count": len(advice),
+                "provider": args.provider,
+                "model": args.model,
+                "statuses": [item.get("llm_provider_status") for item in advice],
+                "output": str(ADVICE_MD),
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
     return 0
 
 

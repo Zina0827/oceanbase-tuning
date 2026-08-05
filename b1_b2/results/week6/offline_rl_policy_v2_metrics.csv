@@ -1,0 +1,2 @@
+trained_at,algorithm,offline_samples,real_samples,total_samples,positive_real_samples,ridge,train_mse,residual_std,accepted_candidates,rejected_candidates
+2026-08-05T17:36:37,conservative_offline_fitted_reward_policy_v2,6,9,15,3,1.0,0.00037217,0.01929179,2,28

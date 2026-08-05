@@ -1,0 +1,11 @@
+scenario_id,anomaly_type,description,root_metrics,points,anomaly_points,data_status
+S01,cpu_saturation,CPU 使用率和线程队列升高，触发延迟上升。,cpu_usage|thread_queue_len|tenant_cpu_wait_ms|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S02,io_wait_spike,IO wait 与日志同步延迟升高，事务提交变慢。,io_wait|clog_sync_latency_ms|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S03,memory_pressure,内存水位升高，活跃会话和延迟同步上升。,memory_usage|ob_active_session_num|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S04,network_partition,网络 RTT 急剧升高，吞吐下降并引发延迟异常。,network_rtt_ms|qps|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S05,plan_cache_miss,计划缓存命中率下降，SQL 执行开销升高。,ob_plan_cache_hit_rate|cpu_usage|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S06,active_session_surge,活跃会话突增，排队和延迟升高。,ob_active_session_num|thread_queue_len|latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S07,disk_usage_high,磁盘使用率接近阈值，日志写入限流风险升高。,disk_usage|io_wait|clog_sync_latency_ms,36,6,synthetic_scenario_suite_for_final_demo
+S08,qps_drop,吞吐下降但延迟上升不明显，偏向容量或上游流量异常。,qps|ob_active_session_num|cpu_usage,36,6,synthetic_scenario_suite_for_final_demo
+S09,metric_missing,部分监控指标缺失，用于验证 A1 缺失值处理和 A2 鲁棒性。,memory_usage|io_wait|network_rtt_ms,36,6,synthetic_scenario_suite_for_final_demo
+S10,mixed_high_load,CPU、IO、活跃会话同时升高，模拟混合高负载。,cpu_usage|io_wait|ob_active_session_num|latency_ms,36,6,synthetic_scenario_suite_for_final_demo

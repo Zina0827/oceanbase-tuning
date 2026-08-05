@@ -1,0 +1,44 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "obagent-stat"
+    metrics_path: "/metrics/stat"
+    static_configs:
+      - targets: ["obstandalone:8088"]
+        labels:
+          cluster: "obstandalone"
+          tenant: "sys"
+          source: "obagent"
+    fallback_scrape_protocol: PrometheusText0.0.4
+
+  - job_name: "obagent-node-ob"
+    metrics_path: "/metrics/node/ob"
+    static_configs:
+      - targets: ["obstandalone:8088"]
+        labels:
+          cluster: "obstandalone"
+          tenant: "sys"
+          source: "obagent"
+    fallback_scrape_protocol: PrometheusText0.0.4
+
+  - job_name: "obagent-ob-basic"
+    metrics_path: "/metrics/ob/basic"
+    static_configs:
+      - targets: ["obstandalone:8088"]
+        labels:
+          cluster: "obstandalone"
+          tenant: "sys"
+          source: "obagent"
+    fallback_scrape_protocol: PrometheusText0.0.4
+
+  - job_name: "obagent-ob-extra"
+    metrics_path: "/metrics/ob/extra"
+    static_configs:
+      - targets: ["obstandalone:8088"]
+        labels:
+          cluster: "obstandalone"
+          tenant: "sys"
+          source: "obagent"
+    fallback_scrape_protocol: PrometheusText0.0.4
