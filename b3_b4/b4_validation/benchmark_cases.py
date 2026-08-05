@@ -40,19 +40,21 @@ class BenchmarkCase:
         m["run_type"] = "baseline"
         return m
 
-    def run(self, policy):
-        """按一条 B2 调优策略跑一次，返回调优后指标。policy 为 dict。"""
+    def run(self, policy, repeat_index=0):
+        """按一条 B2 调优策略跑一次，返回调优后指标。policy 为 dict。
+        repeat_index：第几次重复跑（用于多轮重复验证时产生不同但确定性可复现
+        的模拟噪声，而不是每次都完全一样，模拟真实环境的跑批波动）。"""
         if self.mode == "simulation":
-            return self._run_simulation(policy)
+            return self._run_simulation(policy, repeat_index=repeat_index)
         elif self.mode == "real":
             return self._run_real(policy)
         raise ValueError("未知运行模式: %s" % self.mode)
 
     # ------------------------------------------------------------------
-    def _run_simulation(self, policy):
+    def _run_simulation(self, policy, repeat_index=0):
         gain = float(policy.get("estimated_throughput_gain", 0.0))
         p95_red = float(policy.get("estimated_p95_reduction", 0.0))
-        key = "%s|%s" % (self.name, policy.get("parameter_name", ""))
+        key = "%s|%s|rep%d" % (self.name, policy.get("parameter_name", ""), repeat_index)
         j = _stable_jitter(key, scale=0.008)
 
         base = self.baseline

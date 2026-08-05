@@ -1,0 +1,5 @@
+﻿concurrency,task_count,elapsed_seconds,throughput_per_sec,error_count
+1,200,0.0819,2440.63,0
+4,200,0.0093,21454.16,0
+8,200,0.0071,28050.1,0
+16,200,0.0085,23636.47,0

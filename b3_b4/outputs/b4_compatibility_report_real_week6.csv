@@ -1,0 +1,9 @@
+﻿file,exists,missing_columns,status,check_type,scenario_id,workload_type
+real_trial_plan,True,-,PASS,interface_file,,
+pareto_candidates,True,-,PASS,interface_file,,
+safety_boundary,True,-,PASS,interface_file,,
+bo_rejections,True,-,PASS,interface_file,,
+python_env,True,python=3.10.0 pandas=2.3.3,INFO,interface_file,,
+,,,PASS,scenario,oltp_default,TPC-C
+,,,PASS,scenario,olap_default,TPC-H
+,,,PASS,scenario,oltp_conservative,TPC-C

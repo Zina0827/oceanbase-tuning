@@ -1,0 +1,11 @@
+﻿event_id,anomaly_type,metric_name,naive_mae,robust_adaptive_mae,adaptive_better,improve_pct
+EVT-01,cpu_overload,cpu_usage,1.392107,2.137694,False,-53.56
+EVT-01,cpu_overload,memory_usage,0.196267,0.185411,True,5.53
+EVT-01,cpu_overload,io_wait,0.457357,0.374935,True,18.02
+EVT-01,cpu_overload,qps,0.241182,0.22269,True,7.67
+EVT-01,cpu_overload,latency_ms,0.736888,1.045145,False,-41.83
+EVT-02,io_bottleneck,cpu_usage,0.22589,0.249034,False,-10.25
+EVT-02,io_bottleneck,memory_usage,0.258689,0.26508,False,-2.47
+EVT-02,io_bottleneck,io_wait,1.176924,2.380155,False,-102.24
+EVT-02,io_bottleneck,qps,0.953562,0.957015,False,-0.36
+EVT-02,io_bottleneck,latency_ms,1.186368,1.520853,False,-28.19

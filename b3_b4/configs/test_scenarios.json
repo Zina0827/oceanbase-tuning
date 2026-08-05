@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_id": "oltp_default",
+    "workload_type": "TPC-C",
+    "repeat_runs": 3,
+    "promote_min_throughput_gain": 0.02,
+    "promote_min_reward": 0.0,
+    "description": "默认 OLTP(TPC-C) 场景，对齐 Week4 推广阈值"
+  },
+  {
+    "scenario_id": "olap_default",
+    "workload_type": "TPC-H",
+    "repeat_runs": 3,
+    "promote_min_throughput_gain": 0.02,
+    "promote_min_reward": 0.0,
+    "description": "默认 OLAP(TPC-H) 场景"
+  },
+  {
+    "scenario_id": "oltp_conservative",
+    "workload_type": "TPC-C",
+    "repeat_runs": 5,
+    "promote_min_throughput_gain": 0.03,
+    "promote_min_reward": 0.01,
+    "description": "更保守的 OLTP 场景：更高推广门槛 + 更多重复验证次数，用于对风险敏感的参数"
+  }
+]

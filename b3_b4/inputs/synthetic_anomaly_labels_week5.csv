@@ -1,0 +1,7 @@
+﻿event_id,anomaly_type,phase,start_timestamp,end_timestamp
+EVT-01,cpu_overload,baseline,2026-07-16 05:40:00,2026-07-16 06:00:00
+EVT-01,cpu_overload,injection,2026-07-16 06:00:00,2026-07-16 06:40:00
+EVT-01,cpu_overload,recovery,2026-07-16 06:40:00,2026-07-16 07:00:00
+EVT-02,io_bottleneck,baseline,2026-07-17 06:40:00,2026-07-17 07:00:00
+EVT-02,io_bottleneck,injection,2026-07-17 07:00:00,2026-07-17 07:50:00
+EVT-02,io_bottleneck,recovery,2026-07-17 07:50:00,2026-07-17 08:10:00
